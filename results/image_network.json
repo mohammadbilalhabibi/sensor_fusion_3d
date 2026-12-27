@@ -1,0 +1,116 @@
+{
+ "fitting_frames": 1200,
+ "development_frames": 120,
+ "average_precision": {
+  "person or cyclist": {
+   "0-60 m": {
+    "original": 57.4,
+    "fitted": 74.6,
+    "points": 22379
+   },
+   "0-20 m": {
+    "original": 62.3,
+    "fitted": 82.0,
+    "points": 19983
+   },
+   "20-35 m": {
+    "original": 20.5,
+    "fitted": 34.4,
+    "points": 2107
+   },
+   "35-60 m": {
+    "original": 2.7,
+    "fitted": 3.2,
+    "points": 289
+   }
+  },
+  "vehicle": {
+   "0-60 m": {
+    "original": 79.0,
+    "fitted": 87.3,
+    "points": 184457
+   },
+   "0-20 m": {
+    "original": 84.2,
+    "fitted": 89.5,
+    "points": 145386
+   },
+   "20-35 m": {
+    "original": 61.0,
+    "fitted": 82.1,
+    "points": 32973
+   },
+   "35-60 m": {
+    "original": 39.4,
+    "fitted": 71.3,
+    "points": 6098
+   }
+  },
+  "person, not cyclist": {
+   "0-60 m": {
+    "original": 69.9,
+    "fitted": 66.6,
+    "points": 15313
+   },
+   "0-20 m": {
+    "original": 76.3,
+    "fitted": 72.5,
+    "points": 13962
+   },
+   "20-35 m": {
+    "original": 20.3,
+    "fitted": 22.6,
+    "points": 1247
+   },
+   "35-60 m": {
+    "original": 2.7,
+    "fitted": 1.2,
+    "points": 104
+   }
+  },
+  "cyclist": {
+   "0-60 m": {
+    "original": 9.1,
+    "fitted": 26.5,
+    "points": 7066
+   },
+   "0-20 m": {
+    "original": 9.5,
+    "fitted": 34.5,
+    "points": 6021
+   },
+   "20-35 m": {
+    "original": 8.3,
+    "fitted": 5.1,
+    "points": 860
+   },
+   "35-60 m": {
+    "original": 1.1,
+    "fitted": 2.2,
+    "points": 185
+   }
+  }
+ },
+ "known_and_new_drives": {
+  "person or cyclist": {
+   "original": 90.6,
+   "known drives": 96.9,
+   "new drives": 95.2
+  },
+  "vehicle": {
+   "original": 93.9,
+   "known drives": 97.7,
+   "new drives": 96.5
+  },
+  "person, not cyclist": {
+   "original": 83.8,
+   "known drives": 93.4,
+   "new drives": 88.0
+  },
+  "cyclist": {
+   "original": 37.7,
+   "known drives": 76.0,
+   "new drives": 51.9
+  }
+ }
+}
