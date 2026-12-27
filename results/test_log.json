@@ -1,0 +1,72 @@
+{
+ "lidar_1": {
+  "sha256": "be8ddf7911a1910530c67ee3822988826a55290c8af3bd7825f8401036f18db8",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-26 19:39"
+ },
+ "fusion_1": {
+  "sha256": "42317dc12947bbaacf76466516a15f52e14478ebb38e12517f16ba0d6db5f8ff",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-26 19:45"
+ },
+ "robust_1": {
+  "sha256": "b292270804e435e5660cf4f065eb19ccd41c0e6393b694401f14266c9ee57f7a",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-26 19:45"
+ },
+ "image_network": {
+  "sha256": "6058101c7cf78e31458b68b0c759ab5e3a7b9d6d77b10aa3c8d610c575015b7c",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-26 19:45"
+ },
+ "lidar_2": {
+  "sha256": "0869390ca6c1af082a50d8b999ce5880d58020a274fb6823d005f4bdeab9749a",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-27 02:27"
+ },
+ "fusion_2": {
+  "sha256": "e994720e6fd1a700c7528135711e96a73186bda994db71797e148ab9839853da",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-27 02:32"
+ },
+ "robust_2": {
+  "sha256": "20f66d7ea600936023bb121e8312d3db274bf4eaeeef59613ba662077bd0c789",
+  "decoding": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "first_use": "2026-12-27 02:32"
+ }
+}

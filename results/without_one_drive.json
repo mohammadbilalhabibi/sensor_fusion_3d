@@ -1,0 +1,86 @@
+{
+ "recording": "2011_09_29_drive_0071",
+ "class": "Pedestrian",
+ "moderate_objects": {
+  "all": 1739,
+  "without": 922
+ },
+ "blocks": {
+  "all": 116,
+  "without": 105
+ },
+ "fusion": {
+  "gain": 3.14,
+  "gain_repeats": [
+   2.38,
+   3.9
+  ],
+  "gain_interval": [
+   1.03,
+   5.51
+  ],
+  "break_even": 1.06,
+  "break_even_repeats": [
+   0.9,
+   1.18
+  ],
+  "break_even_interval": [
+   0.67,
+   1.84
+  ],
+  "harm_from": 3.0,
+  "harm_from_mean": 2.0,
+  "harm_from_repeats": [
+   2.0,
+   3.0
+  ]
+ },
+ "robust": {
+  "gain": 3.4,
+  "gain_repeats": [
+   2.63,
+   4.16
+  ],
+  "gain_interval": [
+   0.79,
+   5.69
+  ],
+  "break_even": 3.38,
+  "break_even_repeats": [
+   2.81,
+   3.62
+  ],
+  "break_even_interval": [
+   1.52,
+   10.0
+  ],
+  "harm_from": null,
+  "harm_from_mean": null,
+  "harm_from_repeats": [
+   null,
+   null
+  ]
+ },
+ "all_pictures_but_whole_recordings_drawn": {
+  "fusion": {
+   "gain_interval": [
+    1.29,
+    7.28
+   ],
+   "break_even_interval": [
+    0.69,
+    1.52
+   ]
+  },
+  "robust": {
+   "gain_interval": [
+    0.92,
+    7.08
+   ],
+   "break_even_interval": [
+    1.31,
+    7.07
+   ]
+  }
+ }
+}

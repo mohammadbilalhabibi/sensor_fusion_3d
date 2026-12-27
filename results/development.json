@@ -1,0 +1,109 @@
+{
+ "frames": 472,
+ "recordings": 16,
+ "blocks": 26,
+ "classes": {
+  "Car": {
+   "labels": 1015,
+   "recordings_with_labels": 7,
+   "average_precision": {
+    "lidar_1": 66.36,
+    "fusion_1": 67.97,
+    "robust_1": 67.42,
+    "lidar_2": 61.53,
+    "fusion_2": 64.33,
+    "robust_2": 63.73
+   },
+   "gain_fusion": {
+    "points": 2.21,
+    "repeats": [
+     1.61,
+     2.8
+    ],
+    "interval": [
+     1.02,
+     4.84
+    ]
+   },
+   "gain_robust": {
+    "points": 1.63,
+    "repeats": [
+     1.06,
+     2.2
+    ],
+    "interval": [
+     0.35,
+     3.13
+    ]
+   }
+  },
+  "Pedestrian": {
+   "labels": 265,
+   "recordings_with_labels": 12,
+   "average_precision": {
+    "lidar_1": 54.1,
+    "fusion_1": 56.7,
+    "robust_1": 55.14,
+    "lidar_2": 47.54,
+    "fusion_2": 52.52,
+    "robust_2": 53.95
+   },
+   "gain_fusion": {
+    "points": 3.79,
+    "repeats": [
+     2.61,
+     4.98
+    ],
+    "interval": [
+     -0.94,
+     11.63
+    ]
+   },
+   "gain_robust": {
+    "points": 3.73,
+    "repeats": [
+     1.04,
+     6.42
+    ],
+    "interval": [
+     -0.12,
+     8.96
+    ]
+   }
+  },
+  "Cyclist": {
+   "labels": 104,
+   "recordings_with_labels": 4,
+   "average_precision": {
+    "lidar_1": 68.3,
+    "fusion_1": 59.76,
+    "robust_1": 64.02,
+    "lidar_2": 69.3,
+    "fusion_2": 63.4,
+    "robust_2": 66.75
+   },
+   "gain_fusion": {
+    "points": -7.22,
+    "repeats": [
+     -8.54,
+     -5.9
+    ],
+    "interval": [
+     -16.71,
+     -1.81
+    ]
+   },
+   "gain_robust": {
+    "points": -3.41,
+    "repeats": [
+     -4.27,
+     -2.55
+    ],
+    "interval": [
+     -10.13,
+     1.38
+    ]
+   }
+  }
+ }
+}

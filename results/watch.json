@@ -1,0 +1,60 @@
+{
+ "pictures": 5,
+ "clear": 1.5,
+ "dev": {
+  "frames": 472,
+  "best_angle_of_all": -0.1,
+  "1 pictures": {
+   "clear_percent": 50.6,
+   "median_error": 0.1,
+   "within_0.25_percent": 96.8,
+   "within_0.5_percent": 100.0,
+   "within_1_percent": 100.0,
+   "wrong_and_clear_percent": 0.0
+  },
+  "5 pictures": {
+   "clear_percent": 89.8,
+   "median_error": 0.1,
+   "within_0.25_percent": 96.1,
+   "within_0.5_percent": 96.8,
+   "within_1_percent": 96.8,
+   "wrong_and_clear_percent": 2.9
+  },
+  "20 pictures": {
+   "clear_percent": 97.2,
+   "median_error": 0.1,
+   "within_0.25_percent": 99.0,
+   "within_0.5_percent": 99.0,
+   "within_1_percent": 99.0,
+   "wrong_and_clear_percent": 0.99
+  }
+ },
+ "test": {
+  "frames": 3769,
+  "best_angle_of_all": -0.1,
+  "1 pictures": {
+   "clear_percent": 64.0,
+   "median_error": 0.1,
+   "within_0.25_percent": 94.5,
+   "within_0.5_percent": 100.0,
+   "within_1_percent": 100.0,
+   "wrong_and_clear_percent": 0.0
+  },
+  "5 pictures": {
+   "clear_percent": 97.8,
+   "median_error": 0.1,
+   "within_0.25_percent": 94.6,
+   "within_0.5_percent": 99.8,
+   "within_1_percent": 99.8,
+   "wrong_and_clear_percent": 0.24
+  },
+  "20 pictures": {
+   "clear_percent": 99.3,
+   "median_error": 0.1,
+   "within_0.25_percent": 97.5,
+   "within_0.5_percent": 99.7,
+   "within_1_percent": 99.7,
+   "wrong_and_clear_percent": 0.32
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "simplified_ap": {
+  "fusion": {
+   "Car": {
+    "healthy_camera": {
+     "official": 0.727,
+     "simplified": 0.728
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.102,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      0.673,
+      0.563,
+      1.403,
+      0.705,
+      0.639
+     ],
+     "simplified": [
+      0.674,
+      0.562,
+      1.355,
+      0.714,
+      0.632
+     ]
+    }
+   },
+   "Pedestrian": {
+    "healthy_camera": {
+     "official": 5.546,
+     "simplified": 5.496
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.064,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      1.134,
+      1.095,
+      1.185,
+      1.169,
+      1.105
+     ],
+     "simplified": [
+      1.132,
+      1.095,
+      1.181,
+      1.167,
+      1.103
+     ]
+    }
+   },
+   "Cyclist": {
+    "healthy_camera": {
+     "official": -0.804,
+     "simplified": -0.758
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.083,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "simplified": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "robust": {
+   "Car": {
+    "healthy_camera": {
+     "official": 0.541,
+     "simplified": 0.535
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.067,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      2.046,
+      0.974,
+      3.275,
+      2.077,
+      1.362
+     ],
+     "simplified": [
+      2.015,
+      0.93,
+      3.188,
+      2.083,
+      1.186
+     ]
+    }
+   },
+   "Pedestrian": {
+    "healthy_camera": {
+     "official": 5.248,
+     "simplified": 5.212
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.037,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      3.596,
+      3.634,
+      3.557,
+      4.309,
+      3.245
+     ],
+     "simplified": [
+      3.591,
+      3.623,
+      3.558,
+      4.278,
+      3.25
+     ]
+    }
+   },
+   "Cyclist": {
+    "healthy_camera": {
+     "official": 0.346,
+     "simplified": 0.435
+    },
+    "largest_difference_of_a_mean_gain_at_any_angle": 0.089,
+    "angle_mean_right_left_repeats": {
+     "official": [
+      0.617,
+      0.883,
+      0.183,
+      0.541,
+      0.656
+     ],
+     "simplified": [
+      0.611,
+      0.903,
+      0.213,
+      0.559,
+      0.676
+     ]
+    }
+   }
+  }
+ },
+ "one_recording": {
+  "recording": "2011_09_29_drive_0071",
+  "fusion": {
+   "only_this_recording": {
+    "healthy_camera": {
+     "official": 8.223,
+     "simplified": 8.114
+    },
+    "angle_mean": {
+     "official": 1.207,
+     "simplified": 1.198
+    }
+   },
+   "without_it": {
+    "healthy_camera": {
+     "official": 3.2,
+     "simplified": 3.139
+    },
+    "angle_mean": {
+     "official": 1.04,
+     "simplified": 1.062
+    }
+   }
+  },
+  "robust": {
+   "only_this_recording": {
+    "healthy_camera": {
+     "official": 7.788,
+     "simplified": 7.589
+    },
+    "angle_mean": {
+     "official": 3.949,
+     "simplified": 3.889
+    }
+   },
+   "without_it": {
+    "healthy_camera": {
+     "official": 3.301,
+     "simplified": 3.396
+    },
+    "angle_mean": {
+     "official": 3.29,
+     "simplified": 3.385
+    }
+   }
+  }
+ },
+ "recall_steps_of_the_camera_detector": {
+  "Car": [
+   {
+    "test_set_with_camera": 31,
+    "test_set_without": 31,
+    "draws_with_more_steps_percent": 30.1,
+    "draws_with_fewer_steps_percent": 0.1
+   },
+   {
+    "test_set_with_camera": 31,
+    "test_set_without": 31,
+    "draws_with_more_steps_percent": 21.8,
+    "draws_with_fewer_steps_percent": 0.1
+   }
+  ],
+  "Pedestrian": [
+   {
+    "test_set_with_camera": 27,
+    "test_set_without": 26,
+    "draws_with_more_steps_percent": 94.9,
+    "draws_with_fewer_steps_percent": 0.1
+   },
+   {
+    "test_set_with_camera": 27,
+    "test_set_without": 26,
+    "draws_with_more_steps_percent": 88.9,
+    "draws_with_fewer_steps_percent": 0.1
+   }
+  ],
+  "Cyclist": [
+   {
+    "test_set_with_camera": 31,
+    "test_set_without": 31,
+    "draws_with_more_steps_percent": 7.5,
+    "draws_with_fewer_steps_percent": 37.7
+   },
+   {
+    "test_set_with_camera": 30,
+    "test_set_without": 32,
+    "draws_with_more_steps_percent": 0.7,
+    "draws_with_fewer_steps_percent": 87.3
+   }
+  ]
+ }
+}

@@ -1,0 +1,6900 @@
+{
+ "repeats": 2,
+ "frames": {
+  "all": 3769,
+  "third": 1257
+ },
+ "left_out": [],
+ "average_precision": {
+  "fusion_1": {
+   "clean": {
+    "Car": {
+     "3d": 69.25,
+     "distance": 93.57
+    },
+    "Pedestrian": {
+     "3d": 50.46,
+     "distance": 82.9
+    },
+    "Cyclist": {
+     "3d": 59.9,
+     "distance": 77.5
+    }
+   },
+   "off": {
+    "Car": {
+     "3d": 65.69,
+     "distance": 91.65
+    },
+    "Pedestrian": {
+     "3d": 34.38,
+     "distance": 74.53
+    },
+    "Cyclist": {
+     "3d": 58.33,
+     "distance": 78.51
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "3d": 68.91,
+     "distance": 93.5
+    },
+    "Pedestrian": {
+     "3d": 50.27,
+     "distance": 82.99
+    },
+    "Cyclist": {
+     "3d": 60.87,
+     "distance": 77.07
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "3d": 69.25,
+     "distance": 93.57
+    },
+    "Pedestrian": {
+     "3d": 49.94,
+     "distance": 82.46
+    },
+    "Cyclist": {
+     "3d": 58.96,
+     "distance": 77.32
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "3d": 68.59,
+     "distance": 93.44
+    },
+    "Pedestrian": {
+     "3d": 49.95,
+     "distance": 82.67
+    },
+    "Cyclist": {
+     "3d": 58.84,
+     "distance": 74.8
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "3d": 69.16,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 49.72,
+     "distance": 81.79
+    },
+    "Cyclist": {
+     "3d": 56.45,
+     "distance": 76.05
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "3d": 66.52,
+     "distance": 92.84
+    },
+    "Pedestrian": {
+     "3d": 44.82,
+     "distance": 80.4
+    },
+    "Cyclist": {
+     "3d": 54.82,
+     "distance": 69.51
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "3d": 68.81,
+     "distance": 93.47
+    },
+    "Pedestrian": {
+     "3d": 46.73,
+     "distance": 79.95
+    },
+    "Cyclist": {
+     "3d": 54.71,
+     "distance": 73.62
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "3d": 66.34,
+     "distance": 92.71
+    },
+    "Pedestrian": {
+     "3d": 40.95,
+     "distance": 76.73
+    },
+    "Cyclist": {
+     "3d": 48.94,
+     "distance": 63.04
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "3d": 68.49,
+     "distance": 93.19
+    },
+    "Pedestrian": {
+     "3d": 43.87,
+     "distance": 77.66
+    },
+    "Cyclist": {
+     "3d": 50.35,
+     "distance": 70.2
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "3d": 65.99,
+     "distance": 92.15
+    },
+    "Pedestrian": {
+     "3d": 37.59,
+     "distance": 74.26
+    },
+    "Cyclist": {
+     "3d": 42.88,
+     "distance": 57.67
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "3d": 67.81,
+     "distance": 92.28
+    },
+    "Pedestrian": {
+     "3d": 40.88,
+     "distance": 74.96
+    },
+    "Cyclist": {
+     "3d": 48.35,
+     "distance": 65.78
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "3d": 63.67,
+     "distance": 90.8
+    },
+    "Pedestrian": {
+     "3d": 32.61,
+     "distance": 69.97
+    },
+    "Cyclist": {
+     "3d": 37.24,
+     "distance": 52.13
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "3d": 66.07,
+     "distance": 91.12
+    },
+    "Pedestrian": {
+     "3d": 36.53,
+     "distance": 71.95
+    },
+    "Cyclist": {
+     "3d": 43.78,
+     "distance": 61.75
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "3d": 61.34,
+     "distance": 89.71
+    },
+    "Pedestrian": {
+     "3d": 25.12,
+     "distance": 64.67
+    },
+    "Cyclist": {
+     "3d": 34.6,
+     "distance": 49.13
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "3d": 62.75,
+     "distance": 90.48
+    },
+    "Pedestrian": {
+     "3d": 27.29,
+     "distance": 67.17
+    },
+    "Cyclist": {
+     "3d": 43.48,
+     "distance": 59.16
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "3d": 60.39,
+     "distance": 89.15
+    },
+    "Pedestrian": {
+     "3d": 22.17,
+     "distance": 62.23
+    },
+    "Cyclist": {
+     "3d": 33.32,
+     "distance": 50.62
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "3d": 61.68,
+     "distance": 90.25
+    },
+    "Pedestrian": {
+     "3d": 24.44,
+     "distance": 65.41
+    },
+    "Cyclist": {
+     "3d": 42.21,
+     "distance": 59.87
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "3d": 60.07,
+     "distance": 87.97
+    },
+    "Pedestrian": {
+     "3d": 23.3,
+     "distance": 62.36
+    },
+    "Cyclist": {
+     "3d": 34.76,
+     "distance": 51.64
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "3d": 61.76,
+     "distance": 90.06
+    },
+    "Pedestrian": {
+     "3d": 24.83,
+     "distance": 65.6
+    },
+    "Cyclist": {
+     "3d": 40.57,
+     "distance": 56.34
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "3d": 69.23,
+     "distance": 93.54
+    },
+    "Pedestrian": {
+     "3d": 50.18,
+     "distance": 82.44
+    },
+    "Cyclist": {
+     "3d": 59.59,
+     "distance": 77.55
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "3d": 69.28,
+     "distance": 93.55
+    },
+    "Pedestrian": {
+     "3d": 50.24,
+     "distance": 82.51
+    },
+    "Cyclist": {
+     "3d": 59.58,
+     "distance": 77.56
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "3d": 69.19,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 50.19,
+     "distance": 82.4
+    },
+    "Cyclist": {
+     "3d": 59.6,
+     "distance": 77.58
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "3d": 69.39,
+     "distance": 93.68
+    },
+    "Pedestrian": {
+     "3d": 51.08,
+     "distance": 82.84
+    },
+    "Cyclist": {
+     "3d": 61.09,
+     "distance": 76.07
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "3d": 70.75,
+     "distance": 93.75
+    },
+    "Pedestrian": {
+     "3d": 50.87,
+     "distance": 82.63
+    },
+    "Cyclist": {
+     "3d": 58.5,
+     "distance": 76.16
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "3d": 69.25,
+     "distance": 93.66
+    },
+    "Pedestrian": {
+     "3d": 47.26,
+     "distance": 81.35
+    },
+    "Cyclist": {
+     "3d": 57.42,
+     "distance": 74.6
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "3d": 70.8,
+     "distance": 93.73
+    },
+    "Pedestrian": {
+     "3d": 48.46,
+     "distance": 81.33
+    },
+    "Cyclist": {
+     "3d": 57.48,
+     "distance": 75.44
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "3d": 68.33,
+     "distance": 93.47
+    },
+    "Pedestrian": {
+     "3d": 35.11,
+     "distance": 73.75
+    },
+    "Cyclist": {
+     "3d": 46.92,
+     "distance": 64.68
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "3d": 69.43,
+     "distance": 93.74
+    },
+    "Pedestrian": {
+     "3d": 40.37,
+     "distance": 74.95
+    },
+    "Cyclist": {
+     "3d": 49.9,
+     "distance": 67.33
+    }
+   },
+   "late_100": {
+    "Car": {
+     "3d": 69.11,
+     "distance": 93.46
+    },
+    "Pedestrian": {
+     "3d": 46.42,
+     "distance": 82.39
+    },
+    "Cyclist": {
+     "3d": 59.66,
+     "distance": 74.88
+    }
+   },
+   "late_300": {
+    "Car": {
+     "3d": 67.79,
+     "distance": 91.47
+    },
+    "Pedestrian": {
+     "3d": 40.74,
+     "distance": 78.26
+    },
+    "Cyclist": {
+     "3d": 48.55,
+     "distance": 66.88
+    }
+   },
+   "frozen": {
+    "Car": {
+     "3d": 65.3,
+     "distance": 90.8
+    },
+    "Pedestrian": {
+     "3d": 30.87,
+     "distance": 71.62
+    },
+    "Cyclist": {
+     "3d": 46.57,
+     "distance": 63.18
+    }
+   },
+   "black": {
+    "Car": {
+     "3d": 56.51,
+     "distance": 87.18
+    },
+    "Pedestrian": {
+     "3d": 14.11,
+     "distance": 58.16
+    },
+    "Cyclist": {
+     "3d": 40.75,
+     "distance": 62.06
+    }
+   },
+   "noise": {
+    "Car": {
+     "3d": 53.74,
+     "distance": 85.01
+    },
+    "Pedestrian": {
+     "3d": 12.4,
+     "distance": 56.12
+    },
+    "Cyclist": {
+     "3d": 37.17,
+     "distance": 54.74
+    }
+   },
+   "blurred": {
+    "Car": {
+     "3d": 66.36,
+     "distance": 91.2
+    },
+    "Pedestrian": {
+     "3d": 40.18,
+     "distance": 75.43
+    },
+    "Cyclist": {
+     "3d": 50.67,
+     "distance": 65.85
+    }
+   },
+   "dark": {
+    "Car": {
+     "3d": 69.46,
+     "distance": 93.42
+    },
+    "Pedestrian": {
+     "3d": 49.49,
+     "distance": 81.24
+    },
+    "Cyclist": {
+     "3d": 60.78,
+     "distance": 77.48
+    }
+   },
+   "bright": {
+    "Car": {
+     "3d": 69.61,
+     "distance": 93.6
+    },
+    "Pedestrian": {
+     "3d": 49.23,
+     "distance": 82.13
+    },
+    "Cyclist": {
+     "3d": 60.9,
+     "distance": 75.34
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 62.84,
+     "distance": 91.03
+    },
+    "Pedestrian": {
+     "3d": 45.2,
+     "distance": 82.48
+    },
+    "Cyclist": {
+     "3d": 53.74,
+     "distance": 71.15
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 46.56,
+     "distance": 80.85
+    },
+    "Pedestrian": {
+     "3d": 29.5,
+     "distance": 71.68
+    },
+    "Cyclist": {
+     "3d": 37.48,
+     "distance": 53.09
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 20.78,
+     "distance": 55.57
+    },
+    "Pedestrian": {
+     "3d": 13.86,
+     "distance": 52.46
+    },
+    "Cyclist": {
+     "3d": 12.16,
+     "distance": 28.9
+    }
+   }
+  },
+  "lidar_1": {
+   "clean": {
+    "Car": {
+     "3d": 68.38,
+     "distance": 93.15
+    },
+    "Pedestrian": {
+     "3d": 44.63,
+     "distance": 78.03
+    },
+    "Cyclist": {
+     "3d": 59.96,
+     "distance": 76.35
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 61.23,
+     "distance": 89.28
+    },
+    "Pedestrian": {
+     "3d": 38.51,
+     "distance": 76.14
+    },
+    "Cyclist": {
+     "3d": 50.33,
+     "distance": 68.25
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 43.33,
+     "distance": 75.87
+    },
+    "Pedestrian": {
+     "3d": 21.94,
+     "distance": 61.39
+    },
+    "Cyclist": {
+     "3d": 26.5,
+     "distance": 45.34
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 16.82,
+     "distance": 48.23
+    },
+    "Pedestrian": {
+     "3d": 4.78,
+     "distance": 33.36
+    },
+    "Cyclist": {
+     "3d": 4.7,
+     "distance": 15.86
+    }
+   }
+  },
+  "robust_1": {
+   "clean": {
+    "Car": {
+     "3d": 69.04,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 50.51,
+     "distance": 82.14
+    },
+    "Cyclist": {
+     "3d": 59.74,
+     "distance": 77.64
+    }
+   },
+   "off": {
+    "Car": {
+     "3d": 68.68,
+     "distance": 93.09
+    },
+    "Pedestrian": {
+     "3d": 44.22,
+     "distance": 77.86
+    },
+    "Cyclist": {
+     "3d": 60.14,
+     "distance": 77.79
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "3d": 68.88,
+     "distance": 93.5
+    },
+    "Pedestrian": {
+     "3d": 50.42,
+     "distance": 82.15
+    },
+    "Cyclist": {
+     "3d": 61.06,
+     "distance": 77.66
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "3d": 69.05,
+     "distance": 93.54
+    },
+    "Pedestrian": {
+     "3d": 49.72,
+     "distance": 81.98
+    },
+    "Cyclist": {
+     "3d": 59.36,
+     "distance": 77.17
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "3d": 68.61,
+     "distance": 93.46
+    },
+    "Pedestrian": {
+     "3d": 50.16,
+     "distance": 82.03
+    },
+    "Cyclist": {
+     "3d": 61.42,
+     "distance": 76.24
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "3d": 69.0,
+     "distance": 93.52
+    },
+    "Pedestrian": {
+     "3d": 49.7,
+     "distance": 81.71
+    },
+    "Cyclist": {
+     "3d": 58.85,
+     "distance": 76.53
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "3d": 68.34,
+     "distance": 93.39
+    },
+    "Pedestrian": {
+     "3d": 50.02,
+     "distance": 81.06
+    },
+    "Cyclist": {
+     "3d": 60.11,
+     "distance": 74.36
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "3d": 68.95,
+     "distance": 93.45
+    },
+    "Pedestrian": {
+     "3d": 49.28,
+     "distance": 80.83
+    },
+    "Cyclist": {
+     "3d": 58.22,
+     "distance": 75.9
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "3d": 68.26,
+     "distance": 93.28
+    },
+    "Pedestrian": {
+     "3d": 49.38,
+     "distance": 80.18
+    },
+    "Cyclist": {
+     "3d": 59.46,
+     "distance": 73.78
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "3d": 68.81,
+     "distance": 93.37
+    },
+    "Pedestrian": {
+     "3d": 48.34,
+     "distance": 80.05
+    },
+    "Cyclist": {
+     "3d": 57.94,
+     "distance": 75.66
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "3d": 68.17,
+     "distance": 93.16
+    },
+    "Pedestrian": {
+     "3d": 48.74,
+     "distance": 79.65
+    },
+    "Cyclist": {
+     "3d": 57.88,
+     "distance": 73.28
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "3d": 68.72,
+     "distance": 93.28
+    },
+    "Pedestrian": {
+     "3d": 48.2,
+     "distance": 79.53
+    },
+    "Cyclist": {
+     "3d": 58.51,
+     "distance": 74.99
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "3d": 66.53,
+     "distance": 92.61
+    },
+    "Pedestrian": {
+     "3d": 46.31,
+     "distance": 78.63
+    },
+    "Cyclist": {
+     "3d": 57.72,
+     "distance": 72.98
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "3d": 68.52,
+     "distance": 93.07
+    },
+    "Pedestrian": {
+     "3d": 46.07,
+     "distance": 78.98
+    },
+    "Cyclist": {
+     "3d": 58.45,
+     "distance": 73.94
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "3d": 66.3,
+     "distance": 92.09
+    },
+    "Pedestrian": {
+     "3d": 43.53,
+     "distance": 77.6
+    },
+    "Cyclist": {
+     "3d": 56.97,
+     "distance": 72.58
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "3d": 67.77,
+     "distance": 92.58
+    },
+    "Pedestrian": {
+     "3d": 44.09,
+     "distance": 77.9
+    },
+    "Cyclist": {
+     "3d": 59.3,
+     "distance": 73.44
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "3d": 66.38,
+     "distance": 91.62
+    },
+    "Pedestrian": {
+     "3d": 40.05,
+     "distance": 76.87
+    },
+    "Cyclist": {
+     "3d": 57.6,
+     "distance": 72.69
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "3d": 66.39,
+     "distance": 92.46
+    },
+    "Pedestrian": {
+     "3d": 42.21,
+     "distance": 77.44
+    },
+    "Cyclist": {
+     "3d": 58.98,
+     "distance": 74.73
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "3d": 66.28,
+     "distance": 91.2
+    },
+    "Pedestrian": {
+     "3d": 40.8,
+     "distance": 77.03
+    },
+    "Cyclist": {
+     "3d": 57.38,
+     "distance": 72.65
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "3d": 67.63,
+     "distance": 92.38
+    },
+    "Pedestrian": {
+     "3d": 42.3,
+     "distance": 77.56
+    },
+    "Cyclist": {
+     "3d": 58.01,
+     "distance": 73.44
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "3d": 68.98,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 50.48,
+     "distance": 81.99
+    },
+    "Cyclist": {
+     "3d": 60.04,
+     "distance": 77.71
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "3d": 68.99,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 50.52,
+     "distance": 82.01
+    },
+    "Cyclist": {
+     "3d": 60.04,
+     "distance": 77.71
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "3d": 68.97,
+     "distance": 93.52
+    },
+    "Pedestrian": {
+     "3d": 50.52,
+     "distance": 81.96
+    },
+    "Cyclist": {
+     "3d": 60.03,
+     "distance": 77.69
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "3d": 69.38,
+     "distance": 93.68
+    },
+    "Pedestrian": {
+     "3d": 52.36,
+     "distance": 82.38
+    },
+    "Cyclist": {
+     "3d": 60.2,
+     "distance": 77.26
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "3d": 71.06,
+     "distance": 93.7
+    },
+    "Pedestrian": {
+     "3d": 50.54,
+     "distance": 82.17
+    },
+    "Cyclist": {
+     "3d": 59.55,
+     "distance": 77.31
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "3d": 69.23,
+     "distance": 93.69
+    },
+    "Pedestrian": {
+     "3d": 52.63,
+     "distance": 81.56
+    },
+    "Cyclist": {
+     "3d": 61.34,
+     "distance": 76.36
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "3d": 70.89,
+     "distance": 93.7
+    },
+    "Pedestrian": {
+     "3d": 49.86,
+     "distance": 81.52
+    },
+    "Cyclist": {
+     "3d": 60.0,
+     "distance": 76.79
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "3d": 68.92,
+     "distance": 93.63
+    },
+    "Pedestrian": {
+     "3d": 47.66,
+     "distance": 79.62
+    },
+    "Cyclist": {
+     "3d": 60.64,
+     "distance": 74.93
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "3d": 69.38,
+     "distance": 93.74
+    },
+    "Pedestrian": {
+     "3d": 47.38,
+     "distance": 80.03
+    },
+    "Cyclist": {
+     "3d": 57.54,
+     "distance": 75.69
+    }
+   },
+   "late_100": {
+    "Car": {
+     "3d": 69.5,
+     "distance": 93.62
+    },
+    "Pedestrian": {
+     "3d": 50.54,
+     "distance": 82.15
+    },
+    "Cyclist": {
+     "3d": 63.01,
+     "distance": 77.65
+    }
+   },
+   "late_300": {
+    "Car": {
+     "3d": 68.67,
+     "distance": 93.35
+    },
+    "Pedestrian": {
+     "3d": 47.52,
+     "distance": 81.14
+    },
+    "Cyclist": {
+     "3d": 60.05,
+     "distance": 76.42
+    }
+   },
+   "frozen": {
+    "Car": {
+     "3d": 68.24,
+     "distance": 93.2
+    },
+    "Pedestrian": {
+     "3d": 47.13,
+     "distance": 80.31
+    },
+    "Cyclist": {
+     "3d": 60.91,
+     "distance": 76.17
+    }
+   },
+   "black": {
+    "Car": {
+     "3d": 66.16,
+     "distance": 91.73
+    },
+    "Pedestrian": {
+     "3d": 38.81,
+     "distance": 75.66
+    },
+    "Cyclist": {
+     "3d": 61.33,
+     "distance": 76.48
+    }
+   },
+   "noise": {
+    "Car": {
+     "3d": 65.86,
+     "distance": 91.67
+    },
+    "Pedestrian": {
+     "3d": 37.48,
+     "distance": 75.37
+    },
+    "Cyclist": {
+     "3d": 60.51,
+     "distance": 75.86
+    }
+   },
+   "blurred": {
+    "Car": {
+     "3d": 68.75,
+     "distance": 92.68
+    },
+    "Pedestrian": {
+     "3d": 48.55,
+     "distance": 79.52
+    },
+    "Cyclist": {
+     "3d": 60.24,
+     "distance": 75.29
+    }
+   },
+   "dark": {
+    "Car": {
+     "3d": 69.5,
+     "distance": 93.58
+    },
+    "Pedestrian": {
+     "3d": 51.98,
+     "distance": 81.57
+    },
+    "Cyclist": {
+     "3d": 61.63,
+     "distance": 78.67
+    }
+   },
+   "bright": {
+    "Car": {
+     "3d": 69.69,
+     "distance": 93.64
+    },
+    "Pedestrian": {
+     "3d": 50.82,
+     "distance": 81.69
+    },
+    "Cyclist": {
+     "3d": 60.04,
+     "distance": 77.05
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 63.04,
+     "distance": 90.9
+    },
+    "Pedestrian": {
+     "3d": 42.47,
+     "distance": 80.83
+    },
+    "Cyclist": {
+     "3d": 54.33,
+     "distance": 71.74
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 46.33,
+     "distance": 79.3
+    },
+    "Pedestrian": {
+     "3d": 27.22,
+     "distance": 70.14
+    },
+    "Cyclist": {
+     "3d": 34.0,
+     "distance": 51.55
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 20.89,
+     "distance": 54.82
+    },
+    "Pedestrian": {
+     "3d": 9.11,
+     "distance": 47.56
+    },
+    "Cyclist": {
+     "3d": 10.08,
+     "distance": 25.86
+    }
+   }
+  },
+  "fusion_2": {
+   "clean": {
+    "Car": {
+     "3d": 68.86,
+     "distance": 93.38
+    },
+    "Pedestrian": {
+     "3d": 50.55,
+     "distance": 82.78
+    },
+    "Cyclist": {
+     "3d": 56.34,
+     "distance": 75.42
+    }
+   },
+   "off": {
+    "Car": {
+     "3d": 66.45,
+     "distance": 91.62
+    },
+    "Pedestrian": {
+     "3d": 32.95,
+     "distance": 75.25
+    },
+    "Cyclist": {
+     "3d": 57.42,
+     "distance": 73.09
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "3d": 68.71,
+     "distance": 93.38
+    },
+    "Pedestrian": {
+     "3d": 50.28,
+     "distance": 82.98
+    },
+    "Cyclist": {
+     "3d": 57.0,
+     "distance": 74.33
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "3d": 68.8,
+     "distance": 93.37
+    },
+    "Pedestrian": {
+     "3d": 49.73,
+     "distance": 82.22
+    },
+    "Cyclist": {
+     "3d": 56.42,
+     "distance": 74.58
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "3d": 68.59,
+     "distance": 93.32
+    },
+    "Pedestrian": {
+     "3d": 48.94,
+     "distance": 82.65
+    },
+    "Cyclist": {
+     "3d": 55.26,
+     "distance": 71.66
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "3d": 68.64,
+     "distance": 93.35
+    },
+    "Pedestrian": {
+     "3d": 48.2,
+     "distance": 81.75
+    },
+    "Cyclist": {
+     "3d": 55.05,
+     "distance": 73.54
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "3d": 66.55,
+     "distance": 92.99
+    },
+    "Pedestrian": {
+     "3d": 46.69,
+     "distance": 80.04
+    },
+    "Cyclist": {
+     "3d": 52.6,
+     "distance": 67.88
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "3d": 68.29,
+     "distance": 93.18
+    },
+    "Pedestrian": {
+     "3d": 45.58,
+     "distance": 79.19
+    },
+    "Cyclist": {
+     "3d": 53.14,
+     "distance": 70.57
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "3d": 66.11,
+     "distance": 92.52
+    },
+    "Pedestrian": {
+     "3d": 42.17,
+     "distance": 77.05
+    },
+    "Cyclist": {
+     "3d": 46.93,
+     "distance": 62.41
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "3d": 68.06,
+     "distance": 92.66
+    },
+    "Pedestrian": {
+     "3d": 41.99,
+     "distance": 76.27
+    },
+    "Cyclist": {
+     "3d": 51.03,
+     "distance": 67.65
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "3d": 65.86,
+     "distance": 92.05
+    },
+    "Pedestrian": {
+     "3d": 38.07,
+     "distance": 74.13
+    },
+    "Cyclist": {
+     "3d": 41.59,
+     "distance": 57.35
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "3d": 67.49,
+     "distance": 92.53
+    },
+    "Pedestrian": {
+     "3d": 38.42,
+     "distance": 73.35
+    },
+    "Cyclist": {
+     "3d": 48.46,
+     "distance": 63.92
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "3d": 64.0,
+     "distance": 91.54
+    },
+    "Pedestrian": {
+     "3d": 31.07,
+     "distance": 68.55
+    },
+    "Cyclist": {
+     "3d": 34.87,
+     "distance": 52.27
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "3d": 65.89,
+     "distance": 91.8
+    },
+    "Pedestrian": {
+     "3d": 32.62,
+     "distance": 69.52
+    },
+    "Cyclist": {
+     "3d": 44.17,
+     "distance": 60.1
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "3d": 63.23,
+     "distance": 90.39
+    },
+    "Pedestrian": {
+     "3d": 22.16,
+     "distance": 62.13
+    },
+    "Cyclist": {
+     "3d": 32.99,
+     "distance": 49.32
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "3d": 63.47,
+     "distance": 90.75
+    },
+    "Pedestrian": {
+     "3d": 22.21,
+     "distance": 63.88
+    },
+    "Cyclist": {
+     "3d": 42.83,
+     "distance": 57.99
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "3d": 63.09,
+     "distance": 89.85
+    },
+    "Pedestrian": {
+     "3d": 19.84,
+     "distance": 60.23
+    },
+    "Cyclist": {
+     "3d": 31.86,
+     "distance": 49.87
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "3d": 63.15,
+     "distance": 90.5
+    },
+    "Pedestrian": {
+     "3d": 19.52,
+     "distance": 61.42
+    },
+    "Cyclist": {
+     "3d": 41.33,
+     "distance": 59.39
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "3d": 61.61,
+     "distance": 89.51
+    },
+    "Pedestrian": {
+     "3d": 20.38,
+     "distance": 59.31
+    },
+    "Cyclist": {
+     "3d": 33.66,
+     "distance": 50.55
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "3d": 63.14,
+     "distance": 90.4
+    },
+    "Pedestrian": {
+     "3d": 19.24,
+     "distance": 61.66
+    },
+    "Cyclist": {
+     "3d": 39.66,
+     "distance": 55.81
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "3d": 68.83,
+     "distance": 93.37
+    },
+    "Pedestrian": {
+     "3d": 49.84,
+     "distance": 82.45
+    },
+    "Cyclist": {
+     "3d": 57.04,
+     "distance": 75.52
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "3d": 68.85,
+     "distance": 93.39
+    },
+    "Pedestrian": {
+     "3d": 49.91,
+     "distance": 82.5
+    },
+    "Cyclist": {
+     "3d": 57.04,
+     "distance": 75.52
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "3d": 68.83,
+     "distance": 93.37
+    },
+    "Pedestrian": {
+     "3d": 49.87,
+     "distance": 82.42
+    },
+    "Cyclist": {
+     "3d": 57.05,
+     "distance": 75.53
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "3d": 68.73,
+     "distance": 93.51
+    },
+    "Pedestrian": {
+     "3d": 50.72,
+     "distance": 82.72
+    },
+    "Cyclist": {
+     "3d": 55.3,
+     "distance": 72.94
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "3d": 68.84,
+     "distance": 93.52
+    },
+    "Pedestrian": {
+     "3d": 50.25,
+     "distance": 82.09
+    },
+    "Cyclist": {
+     "3d": 56.75,
+     "distance": 73.8
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "3d": 68.52,
+     "distance": 93.49
+    },
+    "Pedestrian": {
+     "3d": 47.74,
+     "distance": 81.26
+    },
+    "Cyclist": {
+     "3d": 54.25,
+     "distance": 70.57
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "3d": 68.73,
+     "distance": 93.55
+    },
+    "Pedestrian": {
+     "3d": 46.03,
+     "distance": 80.83
+    },
+    "Cyclist": {
+     "3d": 55.36,
+     "distance": 73.43
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "3d": 66.31,
+     "distance": 93.34
+    },
+    "Pedestrian": {
+     "3d": 34.13,
+     "distance": 72.31
+    },
+    "Cyclist": {
+     "3d": 43.9,
+     "distance": 61.93
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "3d": 68.54,
+     "distance": 93.65
+    },
+    "Pedestrian": {
+     "3d": 34.56,
+     "distance": 72.76
+    },
+    "Cyclist": {
+     "3d": 45.78,
+     "distance": 66.1
+    }
+   },
+   "late_100": {
+    "Car": {
+     "3d": 68.41,
+     "distance": 93.39
+    },
+    "Pedestrian": {
+     "3d": 48.74,
+     "distance": 81.95
+    },
+    "Cyclist": {
+     "3d": 56.57,
+     "distance": 71.72
+    }
+   },
+   "late_300": {
+    "Car": {
+     "3d": 67.27,
+     "distance": 91.26
+    },
+    "Pedestrian": {
+     "3d": 40.27,
+     "distance": 75.9
+    },
+    "Cyclist": {
+     "3d": 42.29,
+     "distance": 62.33
+    }
+   },
+   "frozen": {
+    "Car": {
+     "3d": 65.41,
+     "distance": 90.95
+    },
+    "Pedestrian": {
+     "3d": 29.59,
+     "distance": 67.17
+    },
+    "Cyclist": {
+     "3d": 41.35,
+     "distance": 59.13
+    }
+   },
+   "black": {
+    "Car": {
+     "3d": 59.37,
+     "distance": 88.82
+    },
+    "Pedestrian": {
+     "3d": 6.88,
+     "distance": 50.33
+    },
+    "Cyclist": {
+     "3d": 39.63,
+     "distance": 57.89
+    }
+   },
+   "noise": {
+    "Car": {
+     "3d": 58.03,
+     "distance": 87.74
+    },
+    "Pedestrian": {
+     "3d": 5.8,
+     "distance": 47.76
+    },
+    "Cyclist": {
+     "3d": 36.54,
+     "distance": 54.18
+    }
+   },
+   "blurred": {
+    "Car": {
+     "3d": 66.71,
+     "distance": 91.19
+    },
+    "Pedestrian": {
+     "3d": 38.5,
+     "distance": 75.48
+    },
+    "Cyclist": {
+     "3d": 47.42,
+     "distance": 62.44
+    }
+   },
+   "dark": {
+    "Car": {
+     "3d": 68.34,
+     "distance": 92.86
+    },
+    "Pedestrian": {
+     "3d": 47.83,
+     "distance": 81.15
+    },
+    "Cyclist": {
+     "3d": 56.93,
+     "distance": 74.27
+    }
+   },
+   "bright": {
+    "Car": {
+     "3d": 69.07,
+     "distance": 93.43
+    },
+    "Pedestrian": {
+     "3d": 49.21,
+     "distance": 82.0
+    },
+    "Cyclist": {
+     "3d": 55.36,
+     "distance": 72.8
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 62.33,
+     "distance": 91.14
+    },
+    "Pedestrian": {
+     "3d": 39.86,
+     "distance": 81.85
+    },
+    "Cyclist": {
+     "3d": 52.76,
+     "distance": 69.02
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 46.05,
+     "distance": 80.53
+    },
+    "Pedestrian": {
+     "3d": 20.19,
+     "distance": 73.82
+    },
+    "Cyclist": {
+     "3d": 40.14,
+     "distance": 55.78
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 21.02,
+     "distance": 56.51
+    },
+    "Pedestrian": {
+     "3d": 6.9,
+     "distance": 51.7
+    },
+    "Cyclist": {
+     "3d": 10.99,
+     "distance": 30.78
+    }
+   }
+  },
+  "lidar_2": {
+   "clean": {
+    "Car": {
+     "3d": 68.28,
+     "distance": 93.23
+    },
+    "Pedestrian": {
+     "3d": 45.28,
+     "distance": 75.65
+    },
+    "Cyclist": {
+     "3d": 57.89,
+     "distance": 74.25
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 59.96,
+     "distance": 89.58
+    },
+    "Pedestrian": {
+     "3d": 32.68,
+     "distance": 74.3
+    },
+    "Cyclist": {
+     "3d": 49.29,
+     "distance": 67.55
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 42.73,
+     "distance": 76.69
+    },
+    "Pedestrian": {
+     "3d": 11.28,
+     "distance": 60.04
+    },
+    "Cyclist": {
+     "3d": 31.79,
+     "distance": 45.75
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 16.42,
+     "distance": 50.2
+    },
+    "Pedestrian": {
+     "3d": 2.76,
+     "distance": 25.65
+    },
+    "Cyclist": {
+     "3d": 3.35,
+     "distance": 17.82
+    }
+   }
+  },
+  "robust_2": {
+   "clean": {
+    "Car": {
+     "3d": 68.7,
+     "distance": 93.49
+    },
+    "Pedestrian": {
+     "3d": 49.9,
+     "distance": 81.79
+    },
+    "Cyclist": {
+     "3d": 58.8,
+     "distance": 76.9
+    }
+   },
+   "off": {
+    "Car": {
+     "3d": 68.74,
+     "distance": 93.08
+    },
+    "Pedestrian": {
+     "3d": 44.01,
+     "distance": 76.31
+    },
+    "Cyclist": {
+     "3d": 57.64,
+     "distance": 75.01
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "3d": 68.49,
+     "distance": 93.49
+    },
+    "Pedestrian": {
+     "3d": 50.4,
+     "distance": 81.89
+    },
+    "Cyclist": {
+     "3d": 58.86,
+     "distance": 76.85
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "3d": 68.73,
+     "distance": 93.46
+    },
+    "Pedestrian": {
+     "3d": 50.26,
+     "distance": 81.56
+    },
+    "Cyclist": {
+     "3d": 58.24,
+     "distance": 76.46
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "3d": 68.34,
+     "distance": 93.42
+    },
+    "Pedestrian": {
+     "3d": 50.08,
+     "distance": 81.73
+    },
+    "Cyclist": {
+     "3d": 58.56,
+     "distance": 75.25
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "3d": 68.61,
+     "distance": 93.44
+    },
+    "Pedestrian": {
+     "3d": 48.87,
+     "distance": 81.17
+    },
+    "Cyclist": {
+     "3d": 57.62,
+     "distance": 76.41
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "3d": 68.3,
+     "distance": 93.31
+    },
+    "Pedestrian": {
+     "3d": 48.66,
+     "distance": 80.36
+    },
+    "Cyclist": {
+     "3d": 57.25,
+     "distance": 72.94
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "3d": 68.36,
+     "distance": 93.37
+    },
+    "Pedestrian": {
+     "3d": 48.34,
+     "distance": 80.16
+    },
+    "Cyclist": {
+     "3d": 57.69,
+     "distance": 75.19
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "3d": 68.23,
+     "distance": 93.21
+    },
+    "Pedestrian": {
+     "3d": 47.81,
+     "distance": 79.36
+    },
+    "Cyclist": {
+     "3d": 56.16,
+     "distance": 72.13
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "3d": 68.3,
+     "distance": 93.34
+    },
+    "Pedestrian": {
+     "3d": 48.7,
+     "distance": 79.19
+    },
+    "Cyclist": {
+     "3d": 57.99,
+     "distance": 74.92
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "3d": 68.27,
+     "distance": 93.2
+    },
+    "Pedestrian": {
+     "3d": 47.8,
+     "distance": 78.47
+    },
+    "Cyclist": {
+     "3d": 56.24,
+     "distance": 71.77
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "3d": 68.25,
+     "distance": 93.33
+    },
+    "Pedestrian": {
+     "3d": 46.53,
+     "distance": 78.29
+    },
+    "Cyclist": {
+     "3d": 58.47,
+     "distance": 74.2
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "3d": 68.12,
+     "distance": 92.99
+    },
+    "Pedestrian": {
+     "3d": 45.94,
+     "distance": 77.4
+    },
+    "Cyclist": {
+     "3d": 54.02,
+     "distance": 71.08
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "3d": 68.32,
+     "distance": 93.24
+    },
+    "Pedestrian": {
+     "3d": 45.81,
+     "distance": 77.49
+    },
+    "Cyclist": {
+     "3d": 57.73,
+     "distance": 74.11
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "3d": 66.62,
+     "distance": 92.13
+    },
+    "Pedestrian": {
+     "3d": 41.35,
+     "distance": 75.38
+    },
+    "Cyclist": {
+     "3d": 54.81,
+     "distance": 70.9
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "3d": 67.76,
+     "distance": 92.69
+    },
+    "Pedestrian": {
+     "3d": 40.73,
+     "distance": 75.69
+    },
+    "Cyclist": {
+     "3d": 57.43,
+     "distance": 73.12
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "3d": 66.65,
+     "distance": 92.08
+    },
+    "Pedestrian": {
+     "3d": 38.71,
+     "distance": 74.93
+    },
+    "Cyclist": {
+     "3d": 54.48,
+     "distance": 70.87
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "3d": 67.94,
+     "distance": 92.27
+    },
+    "Pedestrian": {
+     "3d": 39.05,
+     "distance": 74.57
+    },
+    "Cyclist": {
+     "3d": 57.54,
+     "distance": 75.15
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "3d": 66.48,
+     "distance": 91.95
+    },
+    "Pedestrian": {
+     "3d": 39.71,
+     "distance": 75.01
+    },
+    "Cyclist": {
+     "3d": 55.14,
+     "distance": 72.1
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "3d": 68.34,
+     "distance": 92.12
+    },
+    "Pedestrian": {
+     "3d": 38.63,
+     "distance": 74.71
+    },
+    "Cyclist": {
+     "3d": 54.04,
+     "distance": 72.11
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "3d": 68.7,
+     "distance": 93.47
+    },
+    "Pedestrian": {
+     "3d": 50.43,
+     "distance": 81.55
+    },
+    "Cyclist": {
+     "3d": 58.84,
+     "distance": 76.83
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "3d": 68.72,
+     "distance": 93.48
+    },
+    "Pedestrian": {
+     "3d": 50.48,
+     "distance": 81.57
+    },
+    "Cyclist": {
+     "3d": 58.84,
+     "distance": 76.83
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "3d": 68.7,
+     "distance": 93.47
+    },
+    "Pedestrian": {
+     "3d": 50.43,
+     "distance": 81.53
+    },
+    "Cyclist": {
+     "3d": 58.85,
+     "distance": 76.83
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "3d": 68.2,
+     "distance": 93.59
+    },
+    "Pedestrian": {
+     "3d": 51.9,
+     "distance": 81.43
+    },
+    "Cyclist": {
+     "3d": 59.74,
+     "distance": 75.41
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "3d": 68.35,
+     "distance": 93.66
+    },
+    "Pedestrian": {
+     "3d": 51.46,
+     "distance": 81.63
+    },
+    "Cyclist": {
+     "3d": 60.2,
+     "distance": 76.37
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "3d": 68.04,
+     "distance": 93.58
+    },
+    "Pedestrian": {
+     "3d": 50.74,
+     "distance": 80.74
+    },
+    "Cyclist": {
+     "3d": 58.69,
+     "distance": 74.36
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "3d": 68.28,
+     "distance": 93.66
+    },
+    "Pedestrian": {
+     "3d": 50.25,
+     "distance": 80.89
+    },
+    "Cyclist": {
+     "3d": 57.91,
+     "distance": 75.24
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "3d": 67.85,
+     "distance": 93.51
+    },
+    "Pedestrian": {
+     "3d": 48.41,
+     "distance": 78.56
+    },
+    "Cyclist": {
+     "3d": 58.78,
+     "distance": 72.41
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "3d": 68.06,
+     "distance": 93.61
+    },
+    "Pedestrian": {
+     "3d": 48.74,
+     "distance": 78.64
+    },
+    "Cyclist": {
+     "3d": 59.69,
+     "distance": 75.2
+    }
+   },
+   "late_100": {
+    "Car": {
+     "3d": 68.41,
+     "distance": 93.52
+    },
+    "Pedestrian": {
+     "3d": 51.42,
+     "distance": 81.67
+    },
+    "Cyclist": {
+     "3d": 59.88,
+     "distance": 76.36
+    }
+   },
+   "late_300": {
+    "Car": {
+     "3d": 68.02,
+     "distance": 92.84
+    },
+    "Pedestrian": {
+     "3d": 48.09,
+     "distance": 79.49
+    },
+    "Cyclist": {
+     "3d": 58.21,
+     "distance": 75.85
+    }
+   },
+   "frozen": {
+    "Car": {
+     "3d": 68.02,
+     "distance": 92.33
+    },
+    "Pedestrian": {
+     "3d": 43.35,
+     "distance": 76.45
+    },
+    "Cyclist": {
+     "3d": 56.92,
+     "distance": 73.08
+    }
+   },
+   "black": {
+    "Car": {
+     "3d": 66.37,
+     "distance": 91.71
+    },
+    "Pedestrian": {
+     "3d": 35.46,
+     "distance": 72.53
+    },
+    "Cyclist": {
+     "3d": 58.26,
+     "distance": 74.22
+    }
+   },
+   "noise": {
+    "Car": {
+     "3d": 66.13,
+     "distance": 91.69
+    },
+    "Pedestrian": {
+     "3d": 35.03,
+     "distance": 71.64
+    },
+    "Cyclist": {
+     "3d": 56.93,
+     "distance": 74.74
+    }
+   },
+   "blurred": {
+    "Car": {
+     "3d": 68.58,
+     "distance": 92.67
+    },
+    "Pedestrian": {
+     "3d": 49.92,
+     "distance": 78.65
+    },
+    "Cyclist": {
+     "3d": 57.83,
+     "distance": 71.55
+    }
+   },
+   "dark": {
+    "Car": {
+     "3d": 68.33,
+     "distance": 93.59
+    },
+    "Pedestrian": {
+     "3d": 49.24,
+     "distance": 81.26
+    },
+    "Cyclist": {
+     "3d": 61.23,
+     "distance": 76.17
+    }
+   },
+   "bright": {
+    "Car": {
+     "3d": 68.33,
+     "distance": 93.53
+    },
+    "Pedestrian": {
+     "3d": 49.22,
+     "distance": 81.02
+    },
+    "Cyclist": {
+     "3d": 59.85,
+     "distance": 75.55
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 62.33,
+     "distance": 90.66
+    },
+    "Pedestrian": {
+     "3d": 38.65,
+     "distance": 81.41
+    },
+    "Cyclist": {
+     "3d": 50.09,
+     "distance": 68.87
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 46.02,
+     "distance": 80.3
+    },
+    "Pedestrian": {
+     "3d": 18.74,
+     "distance": 74.13
+    },
+    "Cyclist": {
+     "3d": 34.18,
+     "distance": 52.76
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 20.26,
+     "distance": 55.9
+    },
+    "Pedestrian": {
+     "3d": 6.26,
+     "distance": 46.43
+    },
+    "Cyclist": {
+     "3d": 11.2,
+     "distance": 27.92
+    }
+   }
+  },
+  "baseline": {
+   "clean": {
+    "Car": {
+     "3d": 27.51,
+     "distance": 53.45
+    },
+    "Pedestrian": {
+     "3d": 5.63,
+     "distance": 37.03
+    },
+    "Cyclist": {
+     "3d": 9.13,
+     "distance": 12.64
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "3d": 23.46,
+     "distance": 46.79
+    },
+    "Pedestrian": {
+     "3d": 2.85,
+     "distance": 37.98
+    },
+    "Cyclist": {
+     "3d": 4.33,
+     "distance": 6.34
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "3d": 13.47,
+     "distance": 33.45
+    },
+    "Pedestrian": {
+     "3d": 0.27,
+     "distance": 30.94
+    },
+    "Cyclist": {
+     "3d": 1.39,
+     "distance": 2.28
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "3d": 2.35,
+     "distance": 9.11
+    },
+    "Pedestrian": {
+     "3d": 0.02,
+     "distance": 16.72
+    },
+    "Cyclist": {
+     "3d": 0.15,
+     "distance": 0.76
+    }
+   }
+  }
+ },
+ "gain_over_lidar": {
+  "fusion": {
+   "clean": {
+    "Car": {
+     "points": 0.73,
+     "repeats": [
+      0.87,
+      0.58
+     ],
+     "interval": [
+      0.48,
+      2.26
+     ],
+     "interval_drives": [
+      0.46,
+      2.35
+     ],
+     "busy_drive": 5.78
+    },
+    "Pedestrian": {
+     "points": 5.55,
+     "repeats": [
+      5.82,
+      5.27
+     ],
+     "interval": [
+      3.64,
+      7.43
+     ],
+     "interval_drives": [
+      1.29,
+      7.28
+     ],
+     "busy_drive": 8.11
+    },
+    "Cyclist": {
+     "points": -0.8,
+     "repeats": [
+      -0.06,
+      -1.55
+     ],
+     "interval": [
+      -3.81,
+      1.8
+     ],
+     "interval_drives": [
+      -4.63,
+      2.35
+     ],
+     "busy_drive": 1.31
+    }
+   },
+   "off": {
+    "Car": {
+     "points": -2.26,
+     "repeats": [
+      -2.69,
+      -1.83
+     ],
+     "interval": [
+      -3.45,
+      -0.84
+     ],
+     "interval_drives": [
+      -3.67,
+      -0.34
+     ],
+     "busy_drive": -0.58
+    },
+    "Pedestrian": {
+     "points": -11.29,
+     "repeats": [
+      -10.25,
+      -12.34
+     ],
+     "interval": [
+      -14.61,
+      -6.69
+     ],
+     "interval_drives": [
+      -14.97,
+      -0.55
+     ],
+     "busy_drive": -17.29
+    },
+    "Cyclist": {
+     "points": -1.05,
+     "repeats": [
+      -1.63,
+      -0.47
+     ],
+     "interval": [
+      -5.44,
+      4.9
+     ],
+     "interval_drives": [
+      -5.43,
+      6.6
+     ],
+     "busy_drive": -5.12
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "points": 0.48,
+     "repeats": [
+      0.54,
+      0.43
+     ],
+     "interval": [
+      -0.09,
+      1.49
+     ],
+     "interval_drives": [
+      -0.28,
+      1.58
+     ],
+     "busy_drive": 4.3
+    },
+    "Pedestrian": {
+     "points": 5.32,
+     "repeats": [
+      5.64,
+      4.99
+     ],
+     "interval": [
+      3.3,
+      6.97
+     ],
+     "interval_drives": [
+      0.38,
+      7.14
+     ],
+     "busy_drive": 7.97
+    },
+    "Cyclist": {
+     "points": 0.01,
+     "repeats": [
+      0.91,
+      -0.9
+     ],
+     "interval": [
+      -3.08,
+      2.76
+     ],
+     "interval_drives": [
+      -3.15,
+      3.2
+     ],
+     "busy_drive": 0.38
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "points": 0.7,
+     "repeats": [
+      0.87,
+      0.52
+     ],
+     "interval": [
+      0.44,
+      2.25
+     ],
+     "interval_drives": [
+      0.36,
+      2.42
+     ],
+     "busy_drive": 4.72
+    },
+    "Pedestrian": {
+     "points": 4.88,
+     "repeats": [
+      5.31,
+      4.45
+     ],
+     "interval": [
+      3.05,
+      6.74
+     ],
+     "interval_drives": [
+      1.27,
+      6.21
+     ],
+     "busy_drive": 6.35
+    },
+    "Cyclist": {
+     "points": -1.24,
+     "repeats": [
+      -1.0,
+      -1.48
+     ],
+     "interval": [
+      -4.11,
+      1.19
+     ],
+     "interval_drives": [
+      -5.04,
+      2.0
+     ],
+     "busy_drive": 1.66
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "points": 0.26,
+     "repeats": [
+      0.21,
+      0.31
+     ],
+     "interval": [
+      -0.98,
+      0.65
+     ],
+     "interval_drives": [
+      -1.03,
+      0.72
+     ],
+     "busy_drive": 3.68
+    },
+    "Pedestrian": {
+     "points": 4.49,
+     "repeats": [
+      5.32,
+      3.66
+     ],
+     "interval": [
+      2.5,
+      6.38
+     ],
+     "interval_drives": [
+      0.12,
+      6.17
+     ],
+     "busy_drive": 6.7
+    },
+    "Cyclist": {
+     "points": -1.88,
+     "repeats": [
+      -1.12,
+      -2.63
+     ],
+     "interval": [
+      -5.42,
+      1.11
+     ],
+     "interval_drives": [
+      -6.34,
+      1.99
+     ],
+     "busy_drive": -1.16
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "points": 0.57,
+     "repeats": [
+      0.78,
+      0.36
+     ],
+     "interval": [
+      0.31,
+      1.93
+     ],
+     "interval_drives": [
+      0.13,
+      2.18
+     ],
+     "busy_drive": 3.64
+    },
+    "Pedestrian": {
+     "points": 4.0,
+     "repeats": [
+      5.08,
+      2.92
+     ],
+     "interval": [
+      2.39,
+      6.2
+     ],
+     "interval_drives": [
+      1.29,
+      5.57
+     ],
+     "busy_drive": 4.95
+    },
+    "Cyclist": {
+     "points": -3.18,
+     "repeats": [
+      -3.51,
+      -2.84
+     ],
+     "interval": [
+      -6.34,
+      -0.46
+     ],
+     "interval_drives": [
+      -6.88,
+      -0.11
+     ],
+     "busy_drive": 0.59
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "points": -1.8,
+     "repeats": [
+      -1.86,
+      -1.73
+     ],
+     "interval": [
+      -2.22,
+      -0.1
+     ],
+     "interval_drives": [
+      -2.38,
+      0.1
+     ],
+     "busy_drive": 1.2
+    },
+    "Pedestrian": {
+     "points": 0.8,
+     "repeats": [
+      0.19,
+      1.41
+     ],
+     "interval": [
+      -1.65,
+      2.89
+     ],
+     "interval_drives": [
+      -3.87,
+      2.75
+     ],
+     "busy_drive": 3.41
+    },
+    "Cyclist": {
+     "points": -5.22,
+     "repeats": [
+      -5.14,
+      -5.29
+     ],
+     "interval": [
+      -10.46,
+      -1.76
+     ],
+     "interval_drives": [
+      -12.37,
+      -1.12
+     ],
+     "busy_drive": -5.22
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "points": 0.22,
+     "repeats": [
+      0.44,
+      0.01
+     ],
+     "interval": [
+      -0.88,
+      0.68
+     ],
+     "interval_drives": [
+      -0.92,
+      1.11
+     ],
+     "busy_drive": 3.36
+    },
+    "Pedestrian": {
+     "points": 1.19,
+     "repeats": [
+      2.09,
+      0.29
+     ],
+     "interval": [
+      -1.33,
+      3.94
+     ],
+     "interval_drives": [
+      -1.16,
+      4.68
+     ],
+     "busy_drive": 0.06
+    },
+    "Cyclist": {
+     "points": -5.0,
+     "repeats": [
+      -5.24,
+      -4.75
+     ],
+     "interval": [
+      -9.37,
+      -2.41
+     ],
+     "interval_drives": [
+      -10.13,
+      -1.44
+     ],
+     "busy_drive": -6.14
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "points": -2.11,
+     "repeats": [
+      -2.04,
+      -2.17
+     ],
+     "interval": [
+      -3.27,
+      -1.21
+     ],
+     "interval_drives": [
+      -3.6,
+      -0.72
+     ],
+     "busy_drive": -0.45
+    },
+    "Pedestrian": {
+     "points": -3.4,
+     "repeats": [
+      -3.69,
+      -3.11
+     ],
+     "interval": [
+      -6.22,
+      -0.88
+     ],
+     "interval_drives": [
+      -8.29,
+      -1.07
+     ],
+     "busy_drive": -1.68
+    },
+    "Cyclist": {
+     "points": -10.99,
+     "repeats": [
+      -11.02,
+      -10.96
+     ],
+     "interval": [
+      -18.67,
+      -6.05
+     ],
+     "interval_drives": [
+      -24.6,
+      -4.67
+     ],
+     "busy_drive": -26.47
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "points": -0.05,
+     "repeats": [
+      0.11,
+      -0.22
+     ],
+     "interval": [
+      -1.58,
+      0.3
+     ],
+     "interval_drives": [
+      -1.59,
+      0.4
+     ],
+     "busy_drive": 2.12
+    },
+    "Pedestrian": {
+     "points": -2.03,
+     "repeats": [
+      -0.77,
+      -3.3
+     ],
+     "interval": [
+      -4.74,
+      1.25
+     ],
+     "interval_drives": [
+      -5.17,
+      2.85
+     ],
+     "busy_drive": -3.6
+    },
+    "Cyclist": {
+     "points": -8.23,
+     "repeats": [
+      -9.6,
+      -6.86
+     ],
+     "interval": [
+      -14.55,
+      -3.79
+     ],
+     "interval_drives": [
+      -15.9,
+      -2.36
+     ],
+     "busy_drive": -15.74
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "points": -2.4,
+     "repeats": [
+      -2.38,
+      -2.42
+     ],
+     "interval": [
+      -4.08,
+      -1.83
+     ],
+     "interval_drives": [
+      -4.06,
+      -1.51
+     ],
+     "busy_drive": -0.42
+    },
+    "Pedestrian": {
+     "points": -7.13,
+     "repeats": [
+      -7.04,
+      -7.21
+     ],
+     "interval": [
+      -10.7,
+      -3.57
+     ],
+     "interval_drives": [
+      -11.88,
+      -3.64
+     ],
+     "busy_drive": -6.78
+    },
+    "Cyclist": {
+     "points": -16.69,
+     "repeats": [
+      -17.08,
+      -16.3
+     ],
+     "interval": [
+      -26.3,
+      -10.91
+     ],
+     "interval_drives": [
+      -35.18,
+      -8.29
+     ],
+     "busy_drive": -42.53
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "points": -0.68,
+     "repeats": [
+      -0.57,
+      -0.79
+     ],
+     "interval": [
+      -2.02,
+      -0.15
+     ],
+     "interval_drives": [
+      -1.99,
+      -0.08
+     ],
+     "busy_drive": 1.72
+    },
+    "Pedestrian": {
+     "points": -5.31,
+     "repeats": [
+      -3.76,
+      -6.87
+     ],
+     "interval": [
+      -8.68,
+      -1.47
+     ],
+     "interval_drives": [
+      -8.74,
+      1.42
+     ],
+     "busy_drive": -7.2
+    },
+    "Cyclist": {
+     "points": -10.52,
+     "repeats": [
+      -11.61,
+      -9.43
+     ],
+     "interval": [
+      -19.3,
+      -4.87
+     ],
+     "interval_drives": [
+      -22.88,
+      -3.51
+     ],
+     "busy_drive": -26.55
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "points": -4.5,
+     "repeats": [
+      -4.7,
+      -4.29
+     ],
+     "interval": [
+      -5.55,
+      -3.09
+     ],
+     "interval_drives": [
+      -5.69,
+      -2.88
+     ],
+     "busy_drive": 0.89
+    },
+    "Pedestrian": {
+     "points": -13.12,
+     "repeats": [
+      -12.02,
+      -14.22
+     ],
+     "interval": [
+      -17.78,
+      -8.79
+     ],
+     "interval_drives": [
+      -21.96,
+      -8.98
+     ],
+     "busy_drive": -12.14
+    },
+    "Cyclist": {
+     "points": -22.87,
+     "repeats": [
+      -22.72,
+      -23.02
+     ],
+     "interval": [
+      -33.71,
+      -16.04
+     ],
+     "interval_drives": [
+      -44.62,
+      -12.01
+     ],
+     "busy_drive": -56.3
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "points": -2.35,
+     "repeats": [
+      -2.31,
+      -2.39
+     ],
+     "interval": [
+      -3.23,
+      -1.58
+     ],
+     "interval_drives": [
+      -3.23,
+      -1.53
+     ],
+     "busy_drive": -3.31
+    },
+    "Pedestrian": {
+     "points": -10.39,
+     "repeats": [
+      -8.1,
+      -12.67
+     ],
+     "interval": [
+      -14.55,
+      -5.93
+     ],
+     "interval_drives": [
+      -15.66,
+      -2.57
+     ],
+     "busy_drive": -12.78
+    },
+    "Cyclist": {
+     "points": -14.95,
+     "repeats": [
+      -16.18,
+      -13.72
+     ],
+     "interval": [
+      -24.33,
+      -8.93
+     ],
+     "interval_drives": [
+      -28.29,
+      -7.04
+     ],
+     "busy_drive": -31.51
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "points": -6.05,
+     "repeats": [
+      -7.04,
+      -5.05
+     ],
+     "interval": [
+      -7.29,
+      -4.72
+     ],
+     "interval_drives": [
+      -7.36,
+      -4.37
+     ],
+     "busy_drive": 2.69
+    },
+    "Pedestrian": {
+     "points": -21.32,
+     "repeats": [
+      -19.51,
+      -23.13
+     ],
+     "interval": [
+      -27.38,
+      -16.14
+     ],
+     "interval_drives": [
+      -32.55,
+      -14.27
+     ],
+     "busy_drive": -21.97
+    },
+    "Cyclist": {
+     "points": -25.13,
+     "repeats": [
+      -25.36,
+      -24.91
+     ],
+     "interval": [
+      -34.96,
+      -18.48
+     ],
+     "interval_drives": [
+      -43.76,
+      -13.82
+     ],
+     "busy_drive": -48.96
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "points": -5.22,
+     "repeats": [
+      -5.63,
+      -4.81
+     ],
+     "interval": [
+      -6.21,
+      -3.92
+     ],
+     "interval_drives": [
+      -6.43,
+      -3.82
+     ],
+     "busy_drive": -6.94
+    },
+    "Pedestrian": {
+     "points": -20.21,
+     "repeats": [
+      -17.34,
+      -23.08
+     ],
+     "interval": [
+      -25.58,
+      -14.68
+     ],
+     "interval_drives": [
+      -28.36,
+      -10.48
+     ],
+     "busy_drive": -23.53
+    },
+    "Cyclist": {
+     "points": -15.77,
+     "repeats": [
+      -16.48,
+      -15.06
+     ],
+     "interval": [
+      -24.43,
+      -9.97
+     ],
+     "interval_drives": [
+      -29.68,
+      -7.66
+     ],
+     "busy_drive": -30.89
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "points": -6.59,
+     "repeats": [
+      -7.98,
+      -5.19
+     ],
+     "interval": [
+      -8.58,
+      -5.36
+     ],
+     "interval_drives": [
+      -8.95,
+      -4.51
+     ],
+     "busy_drive": 0.82
+    },
+    "Pedestrian": {
+     "points": -23.95,
+     "repeats": [
+      -22.46,
+      -25.45
+     ],
+     "interval": [
+      -30.46,
+      -18.1
+     ],
+     "interval_drives": [
+      -34.84,
+      -16.97
+     ],
+     "busy_drive": -24.81
+    },
+    "Cyclist": {
+     "points": -26.33,
+     "repeats": [
+      -26.64,
+      -26.03
+     ],
+     "interval": [
+      -35.1,
+      -20.6
+     ],
+     "interval_drives": [
+      -40.83,
+      -16.65
+     ],
+     "busy_drive": -47.47
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "points": -5.91,
+     "repeats": [
+      -6.69,
+      -5.13
+     ],
+     "interval": [
+      -7.27,
+      -4.91
+     ],
+     "interval_drives": [
+      -7.93,
+      -4.61
+     ],
+     "busy_drive": -10.12
+    },
+    "Pedestrian": {
+     "points": -22.98,
+     "repeats": [
+      -20.2,
+      -25.77
+     ],
+     "interval": [
+      -29.57,
+      -17.17
+     ],
+     "interval_drives": [
+      -32.73,
+      -12.16
+     ],
+     "busy_drive": -26.97
+    },
+    "Cyclist": {
+     "points": -17.15,
+     "repeats": [
+      -17.75,
+      -16.56
+     ],
+     "interval": [
+      -25.59,
+      -11.33
+     ],
+     "interval_drives": [
+      -29.56,
+      -10.47
+     ],
+     "busy_drive": -29.95
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "points": -7.49,
+     "repeats": [
+      -8.3,
+      -6.67
+     ],
+     "interval": [
+      -9.15,
+      -5.78
+     ],
+     "interval_drives": [
+      -9.55,
+      -4.91
+     ],
+     "busy_drive": -0.76
+    },
+    "Pedestrian": {
+     "points": -23.12,
+     "repeats": [
+      -21.34,
+      -24.91
+     ],
+     "interval": [
+      -30.14,
+      -16.47
+     ],
+     "interval_drives": [
+      -31.82,
+      -14.58
+     ],
+     "busy_drive": -25.26
+    },
+    "Cyclist": {
+     "points": -24.72,
+     "repeats": [
+      -25.2,
+      -24.23
+     ],
+     "interval": [
+      -31.62,
+      -19.59
+     ],
+     "interval_drives": [
+      -35.05,
+      -17.17
+     ],
+     "busy_drive": -38.43
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "points": -5.88,
+     "repeats": [
+      -6.62,
+      -5.15
+     ],
+     "interval": [
+      -7.31,
+      -4.7
+     ],
+     "interval_drives": [
+      -7.78,
+      -4.47
+     ],
+     "busy_drive": -13.04
+    },
+    "Pedestrian": {
+     "points": -22.92,
+     "repeats": [
+      -19.8,
+      -26.05
+     ],
+     "interval": [
+      -29.31,
+      -17.14
+     ],
+     "interval_drives": [
+      -30.56,
+      -13.58
+     ],
+     "busy_drive": -27.21
+    },
+    "Cyclist": {
+     "points": -18.81,
+     "repeats": [
+      -19.39,
+      -18.23
+     ],
+     "interval": [
+      -27.38,
+      -13.44
+     ],
+     "interval_drives": [
+      -30.67,
+      -11.67
+     ],
+     "busy_drive": -33.08
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "points": 0.7,
+     "repeats": [
+      0.85,
+      0.55
+     ],
+     "interval": [
+      0.47,
+      2.25
+     ],
+     "interval_drives": [
+      0.45,
+      2.35
+     ],
+     "busy_drive": 6.24
+    },
+    "Pedestrian": {
+     "points": 5.05,
+     "repeats": [
+      5.54,
+      4.55
+     ],
+     "interval": [
+      3.12,
+      7.01
+     ],
+     "interval_drives": [
+      0.7,
+      6.76
+     ],
+     "busy_drive": 7.39
+    },
+    "Cyclist": {
+     "points": -0.61,
+     "repeats": [
+      -0.37,
+      -0.85
+     ],
+     "interval": [
+      -3.59,
+      1.95
+     ],
+     "interval_drives": [
+      -4.88,
+      2.45
+     ],
+     "busy_drive": 1.78
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "points": 0.73,
+     "repeats": [
+      0.9,
+      0.57
+     ],
+     "interval": [
+      0.51,
+      2.3
+     ],
+     "interval_drives": [
+      0.49,
+      2.4
+     ],
+     "busy_drive": 6.27
+    },
+    "Pedestrian": {
+     "points": 5.11,
+     "repeats": [
+      5.6,
+      4.63
+     ],
+     "interval": [
+      3.21,
+      7.09
+     ],
+     "interval_drives": [
+      0.92,
+      6.81
+     ],
+     "busy_drive": 7.4
+    },
+    "Cyclist": {
+     "points": -0.62,
+     "repeats": [
+      -0.37,
+      -0.86
+     ],
+     "interval": [
+      -3.6,
+      1.95
+     ],
+     "interval_drives": [
+      -4.88,
+      2.45
+     ],
+     "busy_drive": 1.78
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "points": 0.68,
+     "repeats": [
+      0.82,
+      0.55
+     ],
+     "interval": [
+      0.43,
+      2.23
+     ],
+     "interval_drives": [
+      0.41,
+      2.34
+     ],
+     "busy_drive": 6.23
+    },
+    "Pedestrian": {
+     "points": 5.07,
+     "repeats": [
+      5.56,
+      4.58
+     ],
+     "interval": [
+      3.19,
+      7.04
+     ],
+     "interval_drives": [
+      0.84,
+      6.77
+     ],
+     "busy_drive": 7.4
+    },
+    "Cyclist": {
+     "points": -0.6,
+     "repeats": [
+      -0.36,
+      -0.84
+     ],
+     "interval": [
+      -3.59,
+      1.99
+     ],
+     "interval_drives": [
+      -4.86,
+      2.49
+     ],
+     "busy_drive": 1.78
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "points": 0.28,
+     "repeats": [
+      0.65,
+      -0.08
+     ],
+     "interval": [
+      -0.62,
+      1.51
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.24,
+     "repeats": [
+      5.25,
+      3.23
+     ],
+     "interval": [
+      0.88,
+      6.7
+     ]
+    },
+    "Cyclist": {
+     "points": -0.97,
+     "repeats": [
+      1.82,
+      -3.76
+     ],
+     "interval": [
+      -3.91,
+      2.23
+     ]
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "points": 1.02,
+     "repeats": [
+      2.01,
+      0.03
+     ],
+     "interval": [
+      -0.13,
+      2.05
+     ]
+    },
+    "Pedestrian": {
+     "points": 3.9,
+     "repeats": [
+      5.04,
+      2.76
+     ],
+     "interval": [
+      0.81,
+      6.96
+     ]
+    },
+    "Cyclist": {
+     "points": -1.54,
+     "repeats": [
+      -0.77,
+      -2.3
+     ],
+     "interval": [
+      -3.35,
+      0.79
+     ]
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "points": 0.11,
+     "repeats": [
+      0.51,
+      -0.29
+     ],
+     "interval": [
+      -1.26,
+      1.09
+     ]
+    },
+    "Pedestrian": {
+     "points": 0.84,
+     "repeats": [
+      1.43,
+      0.25
+     ],
+     "interval": [
+      -3.2,
+      4.31
+     ]
+    },
+    "Cyclist": {
+     "points": -3.33,
+     "repeats": [
+      -1.85,
+      -4.8
+     ],
+     "interval": [
+      -7.96,
+      0.64
+     ]
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "points": 0.99,
+     "repeats": [
+      2.06,
+      -0.07
+     ],
+     "interval": [
+      -0.13,
+      2.04
+     ]
+    },
+    "Pedestrian": {
+     "points": 0.58,
+     "repeats": [
+      2.63,
+      -1.46
+     ],
+     "interval": [
+      -2.53,
+      4.27
+     ]
+    },
+    "Cyclist": {
+     "points": -2.74,
+     "repeats": [
+      -1.79,
+      -3.7
+     ],
+     "interval": [
+      -4.57,
+      -0.37
+     ]
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "points": -1.45,
+     "repeats": [
+      -0.41,
+      -2.5
+     ],
+     "interval": [
+      -2.68,
+      -0.13
+     ]
+    },
+    "Pedestrian": {
+     "points": -12.04,
+     "repeats": [
+      -10.72,
+      -13.36
+     ],
+     "interval": [
+      -16.33,
+      -8.31
+     ]
+    },
+    "Cyclist": {
+     "points": -13.75,
+     "repeats": [
+      -12.35,
+      -15.16
+     ],
+     "interval": [
+      -24.74,
+      -5.98
+     ]
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "points": 0.21,
+     "repeats": [
+      0.69,
+      -0.27
+     ],
+     "interval": [
+      -0.74,
+      1.37
+     ]
+    },
+    "Pedestrian": {
+     "points": -9.2,
+     "repeats": [
+      -5.46,
+      -12.93
+     ],
+     "interval": [
+      -14.17,
+      -3.76
+     ]
+    },
+    "Cyclist": {
+     "points": -11.33,
+     "repeats": [
+      -9.37,
+      -13.28
+     ],
+     "interval": [
+      -20.36,
+      -5.77
+     ]
+    }
+   },
+   "late_100": {
+    "Car": {
+     "points": -0.02,
+     "repeats": [
+      0.37,
+      -0.4
+     ],
+     "interval": [
+      -0.85,
+      1.22
+     ]
+    },
+    "Pedestrian": {
+     "points": 0.92,
+     "repeats": [
+      0.59,
+      1.25
+     ],
+     "interval": [
+      -2.62,
+      4.06
+     ]
+    },
+    "Cyclist": {
+     "points": -1.05,
+     "repeats": [
+      0.39,
+      -2.49
+     ],
+     "interval": [
+      -4.84,
+      2.69
+     ]
+    }
+   },
+   "late_300": {
+    "Car": {
+     "points": -1.24,
+     "repeats": [
+      -0.95,
+      -1.54
+     ],
+     "interval": [
+      -2.87,
+      -0.6
+     ]
+    },
+    "Pedestrian": {
+     "points": -6.16,
+     "repeats": [
+      -5.09,
+      -7.22
+     ],
+     "interval": [
+      -10.99,
+      -2.56
+     ]
+    },
+    "Cyclist": {
+     "points": -13.75,
+     "repeats": [
+      -10.72,
+      -16.77
+     ],
+     "interval": [
+      -21.52,
+      -7.89
+     ]
+    }
+   },
+   "frozen": {
+    "Car": {
+     "points": -3.42,
+     "repeats": [
+      -3.44,
+      -3.4
+     ],
+     "interval": [
+      -5.38,
+      -2.42
+     ]
+    },
+    "Pedestrian": {
+     "points": -16.43,
+     "repeats": [
+      -14.96,
+      -17.9
+     ],
+     "interval": [
+      -19.82,
+      -12.87
+     ]
+    },
+    "Cyclist": {
+     "points": -15.2,
+     "repeats": [
+      -12.7,
+      -17.71
+     ],
+     "interval": [
+      -22.36,
+      -9.37
+     ]
+    }
+   },
+   "black": {
+    "Car": {
+     "points": -10.84,
+     "repeats": [
+      -12.23,
+      -9.44
+     ],
+     "interval": [
+      -12.4,
+      -8.72
+     ]
+    },
+    "Pedestrian": {
+     "points": -36.16,
+     "repeats": [
+      -31.72,
+      -40.61
+     ],
+     "interval": [
+      -42.29,
+      -27.54
+     ]
+    },
+    "Cyclist": {
+     "points": -18.97,
+     "repeats": [
+      -18.52,
+      -19.43
+     ],
+     "interval": [
+      -27.22,
+      -11.43
+     ]
+    }
+   },
+   "noise": {
+    "Car": {
+     "points": -12.89,
+     "repeats": [
+      -15.0,
+      -10.78
+     ],
+     "interval": [
+      -15.16,
+      -10.97
+     ]
+    },
+    "Pedestrian": {
+     "points": -37.56,
+     "repeats": [
+      -33.44,
+      -41.69
+     ],
+     "interval": [
+      -43.73,
+      -29.22
+     ]
+    },
+    "Cyclist": {
+     "points": -22.31,
+     "repeats": [
+      -22.1,
+      -22.52
+     ],
+     "interval": [
+      -30.93,
+      -13.75
+     ]
+    }
+   },
+   "blurred": {
+    "Car": {
+     "points": -2.24,
+     "repeats": [
+      -2.38,
+      -2.1
+     ],
+     "interval": [
+      -3.57,
+      -0.79
+     ]
+    },
+    "Pedestrian": {
+     "points": -7.32,
+     "repeats": [
+      -5.66,
+      -8.99
+     ],
+     "interval": [
+      -11.39,
+      -3.13
+     ]
+    },
+    "Cyclist": {
+     "points": -10.12,
+     "repeats": [
+      -8.6,
+      -11.64
+     ],
+     "interval": [
+      -19.39,
+      -2.24
+     ]
+    }
+   },
+   "dark": {
+    "Car": {
+     "points": 0.13,
+     "repeats": [
+      0.72,
+      -0.47
+     ],
+     "interval": [
+      -1.4,
+      0.85
+     ]
+    },
+    "Pedestrian": {
+     "points": 2.0,
+     "repeats": [
+      3.65,
+      0.34
+     ],
+     "interval": [
+      -0.88,
+      5.0
+     ]
+    },
+    "Cyclist": {
+     "points": -0.31,
+     "repeats": [
+      1.5,
+      -2.13
+     ],
+     "interval": [
+      -3.23,
+      2.56
+     ]
+    }
+   },
+   "bright": {
+    "Car": {
+     "points": 0.57,
+     "repeats": [
+      0.87,
+      0.26
+     ],
+     "interval": [
+      -0.4,
+      2.06
+     ]
+    },
+    "Pedestrian": {
+     "points": 2.56,
+     "repeats": [
+      3.4,
+      1.72
+     ],
+     "interval": [
+      -0.44,
+      5.19
+     ]
+    },
+    "Cyclist": {
+     "points": -1.04,
+     "repeats": [
+      1.63,
+      -3.7
+     ],
+     "interval": [
+      -3.86,
+      1.91
+     ]
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "points": 1.99,
+     "repeats": [
+      1.6,
+      2.37
+     ],
+     "interval": [
+      0.48,
+      2.63
+     ]
+    },
+    "Pedestrian": {
+     "points": 6.94,
+     "repeats": [
+      6.7,
+      7.18
+     ],
+     "interval": [
+      3.29,
+      9.55
+     ]
+    },
+    "Cyclist": {
+     "points": 3.44,
+     "repeats": [
+      3.41,
+      3.47
+     ],
+     "interval": [
+      -0.81,
+      7.44
+     ]
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "points": 3.28,
+     "repeats": [
+      3.24,
+      3.33
+     ],
+     "interval": [
+      2.18,
+      4.13
+     ]
+    },
+    "Pedestrian": {
+     "points": 8.23,
+     "repeats": [
+      7.56,
+      8.91
+     ],
+     "interval": [
+      5.25,
+      10.68
+     ]
+    },
+    "Cyclist": {
+     "points": 9.67,
+     "repeats": [
+      10.98,
+      8.35
+     ],
+     "interval": [
+      5.79,
+      15.28
+     ]
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "points": 4.28,
+     "repeats": [
+      3.96,
+      4.6
+     ],
+     "interval": [
+      3.33,
+      5.73
+     ]
+    },
+    "Pedestrian": {
+     "points": 6.61,
+     "repeats": [
+      9.08,
+      4.14
+     ],
+     "interval": [
+      4.64,
+      9.34
+     ]
+    },
+    "Cyclist": {
+     "points": 7.55,
+     "repeats": [
+      7.47,
+      7.63
+     ],
+     "interval": [
+      3.46,
+      14.03
+     ]
+    }
+   },
+   "clean_third": {
+    "Car": {
+     "points": 0.43,
+     "repeats": [
+      0.73,
+      0.12
+     ],
+     "interval": [
+      -0.23,
+      1.91
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.74,
+     "repeats": [
+      5.31,
+      4.18
+     ],
+     "interval": [
+      2.34,
+      7.15
+     ]
+    },
+    "Cyclist": {
+     "points": -0.8,
+     "repeats": [
+      1.83,
+      -3.44
+     ],
+     "interval": [
+      -2.86,
+      1.65
+     ]
+    }
+   }
+  },
+  "robust": {
+   "clean": {
+    "Car": {
+     "points": 0.54,
+     "repeats": [
+      0.66,
+      0.42
+     ],
+     "interval": [
+      0.34,
+      2.03
+     ],
+     "interval_drives": [
+      0.3,
+      2.09
+     ],
+     "busy_drive": 2.05
+    },
+    "Pedestrian": {
+     "points": 5.25,
+     "repeats": [
+      5.88,
+      4.62
+     ],
+     "interval": [
+      3.32,
+      7.69
+     ],
+     "interval_drives": [
+      0.92,
+      7.08
+     ],
+     "busy_drive": 7.59
+    },
+    "Cyclist": {
+     "points": 0.35,
+     "repeats": [
+      -0.22,
+      0.91
+     ],
+     "interval": [
+      -1.58,
+      2.24
+     ],
+     "interval_drives": [
+      -1.99,
+      2.71
+     ],
+     "busy_drive": 1.66
+    }
+   },
+   "off": {
+    "Car": {
+     "points": 0.38,
+     "repeats": [
+      0.3,
+      0.46
+     ],
+     "interval": [
+      -0.43,
+      0.77
+     ],
+     "interval_drives": [
+      -0.43,
+      0.94
+     ],
+     "busy_drive": 3.21
+    },
+    "Pedestrian": {
+     "points": -0.85,
+     "repeats": [
+      -0.41,
+      -1.28
+     ],
+     "interval": [
+      -1.47,
+      0.2
+     ],
+     "interval_drives": [
+      -1.37,
+      0.76
+     ],
+     "busy_drive": -1.38
+    },
+    "Cyclist": {
+     "points": -0.04,
+     "repeats": [
+      0.18,
+      -0.26
+     ],
+     "interval": [
+      -1.23,
+      1.05
+     ],
+     "interval_drives": [
+      -0.89,
+      0.83
+     ],
+     "busy_drive": -0.35
+    }
+   },
+   "yaw_+0.25": {
+    "Car": {
+     "points": 0.36,
+     "repeats": [
+      0.51,
+      0.2
+     ],
+     "interval": [
+      0.12,
+      1.51
+     ],
+     "interval_drives": [
+      0.11,
+      1.57
+     ],
+     "busy_drive": 2.3
+    },
+    "Pedestrian": {
+     "points": 5.45,
+     "repeats": [
+      5.78,
+      5.12
+     ],
+     "interval": [
+      3.55,
+      7.34
+     ],
+     "interval_drives": [
+      0.73,
+      7.1
+     ],
+     "busy_drive": 7.45
+    },
+    "Cyclist": {
+     "points": 1.03,
+     "repeats": [
+      1.1,
+      0.97
+     ],
+     "interval": [
+      -0.87,
+      2.81
+     ],
+     "interval_drives": [
+      -1.14,
+      3.18
+     ],
+     "busy_drive": 1.16
+    }
+   },
+   "yaw_-0.25": {
+    "Car": {
+     "points": 0.56,
+     "repeats": [
+      0.67,
+      0.44
+     ],
+     "interval": [
+      0.36,
+      2.04
+     ],
+     "interval_drives": [
+      0.28,
+      2.14
+     ],
+     "busy_drive": 2.41
+    },
+    "Pedestrian": {
+     "points": 5.03,
+     "repeats": [
+      5.09,
+      4.97
+     ],
+     "interval": [
+      2.99,
+      6.99
+     ],
+     "interval_drives": [
+      0.72,
+      6.41
+     ],
+     "busy_drive": 6.77
+    },
+    "Cyclist": {
+     "points": -0.13,
+     "repeats": [
+      -0.6,
+      0.34
+     ],
+     "interval": [
+      -2.01,
+      1.47
+     ],
+     "interval_drives": [
+      -2.48,
+      1.96
+     ],
+     "busy_drive": 1.33
+    }
+   },
+   "yaw_+0.5": {
+    "Car": {
+     "points": 0.14,
+     "repeats": [
+      0.23,
+      0.06
+     ],
+     "interval": [
+      -0.7,
+      0.68
+     ],
+     "interval_drives": [
+      -0.76,
+      0.94
+     ],
+     "busy_drive": 0.53
+    },
+    "Pedestrian": {
+     "points": 5.16,
+     "repeats": [
+      5.53,
+      4.8
+     ],
+     "interval": [
+      3.29,
+      6.85
+     ],
+     "interval_drives": [
+      0.17,
+      6.76
+     ],
+     "busy_drive": 7.45
+    },
+    "Cyclist": {
+     "points": 1.07,
+     "repeats": [
+      1.46,
+      0.67
+     ],
+     "interval": [
+      -0.82,
+      2.84
+     ],
+     "interval_drives": [
+      -0.69,
+      3.1
+     ],
+     "busy_drive": 0.92
+    }
+   },
+   "yaw_-0.5": {
+    "Car": {
+     "points": 0.48,
+     "repeats": [
+      0.63,
+      0.33
+     ],
+     "interval": [
+      0.25,
+      1.74
+     ],
+     "interval_drives": [
+      0.16,
+      1.8
+     ],
+     "busy_drive": 2.17
+    },
+    "Pedestrian": {
+     "points": 4.33,
+     "repeats": [
+      5.07,
+      3.59
+     ],
+     "interval": [
+      2.7,
+      6.53
+     ],
+     "interval_drives": [
+      0.64,
+      5.82
+     ],
+     "busy_drive": 6.13
+    },
+    "Cyclist": {
+     "points": -0.69,
+     "repeats": [
+      -1.11,
+      -0.28
+     ],
+     "interval": [
+      -3.03,
+      1.03
+     ],
+     "interval_drives": [
+      -4.18,
+      1.5
+     ],
+     "busy_drive": 1.52
+    }
+   },
+   "yaw_+1": {
+    "Car": {
+     "points": -0.01,
+     "repeats": [
+      -0.04,
+      0.02
+     ],
+     "interval": [
+      -1.38,
+      0.27
+     ],
+     "interval_drives": [
+      -1.44,
+      0.35
+     ],
+     "busy_drive": 1.4
+    },
+    "Pedestrian": {
+     "points": 4.38,
+     "repeats": [
+      5.39,
+      3.38
+     ],
+     "interval": [
+      2.67,
+      6.18
+     ],
+     "interval_drives": [
+      -0.14,
+      6.28
+     ],
+     "busy_drive": 7.2
+    },
+    "Cyclist": {
+     "points": -0.25,
+     "repeats": [
+      0.15,
+      -0.65
+     ],
+     "interval": [
+      -3.0,
+      1.87
+     ],
+     "interval_drives": [
+      -3.08,
+      2.42
+     ],
+     "busy_drive": -1.8
+    }
+   },
+   "yaw_-1": {
+    "Car": {
+     "points": 0.33,
+     "repeats": [
+      0.57,
+      0.08
+     ],
+     "interval": [
+      -0.17,
+      1.18
+     ],
+     "interval_drives": [
+      -0.21,
+      1.32
+     ],
+     "busy_drive": 2.14
+    },
+    "Pedestrian": {
+     "points": 3.85,
+     "repeats": [
+      4.64,
+      3.05
+     ],
+     "interval": [
+      2.32,
+      5.47
+     ],
+     "interval_drives": [
+      0.59,
+      4.96
+     ],
+     "busy_drive": 4.87
+    },
+    "Cyclist": {
+     "points": -0.97,
+     "repeats": [
+      -1.74,
+      -0.21
+     ],
+     "interval": [
+      -3.1,
+      0.71
+     ],
+     "interval_drives": [
+      -2.87,
+      0.61
+     ],
+     "busy_drive": 0.11
+    }
+   },
+   "yaw_+1.5": {
+    "Car": {
+     "points": -0.09,
+     "repeats": [
+      -0.12,
+      -0.06
+     ],
+     "interval": [
+      -1.56,
+      0.19
+     ],
+     "interval_drives": [
+      -1.59,
+      0.24
+     ],
+     "busy_drive": 1.77
+    },
+    "Pedestrian": {
+     "points": 3.63,
+     "repeats": [
+      4.75,
+      2.52
+     ],
+     "interval": [
+      1.96,
+      5.62
+     ],
+     "interval_drives": [
+      -0.98,
+      5.74
+     ],
+     "busy_drive": 6.77
+    },
+    "Cyclist": {
+     "points": -1.12,
+     "repeats": [
+      -0.5,
+      -1.74
+     ],
+     "interval": [
+      -4.52,
+      1.13
+     ],
+     "interval_drives": [
+      -5.63,
+      1.51
+     ],
+     "busy_drive": -4.69
+    }
+   },
+   "yaw_-1.5": {
+    "Car": {
+     "points": 0.23,
+     "repeats": [
+      0.44,
+      0.02
+     ],
+     "interval": [
+      -0.47,
+      0.94
+     ],
+     "interval_drives": [
+      -0.42,
+      1.11
+     ],
+     "busy_drive": 2.66
+    },
+    "Pedestrian": {
+     "points": 3.56,
+     "repeats": [
+      3.71,
+      3.41
+     ],
+     "interval": [
+      1.8,
+      5.24
+     ],
+     "interval_drives": [
+      -0.01,
+      4.7
+     ],
+     "busy_drive": 4.18
+    },
+    "Cyclist": {
+     "points": -0.96,
+     "repeats": [
+      -2.02,
+      0.09
+     ],
+     "interval": [
+      -3.4,
+      1.11
+     ],
+     "interval_drives": [
+      -3.0,
+      1.36
+     ],
+     "busy_drive": -1.89
+    }
+   },
+   "yaw_+2": {
+    "Car": {
+     "points": -0.11,
+     "repeats": [
+      -0.2,
+      -0.02
+     ],
+     "interval": [
+      -1.54,
+      0.18
+     ],
+     "interval_drives": [
+      -1.53,
+      0.24
+     ],
+     "busy_drive": 1.69
+    },
+    "Pedestrian": {
+     "points": 3.31,
+     "repeats": [
+      4.11,
+      2.52
+     ],
+     "interval": [
+      1.28,
+      5.14
+     ],
+     "interval_drives": [
+      -1.63,
+      5.23
+     ],
+     "busy_drive": 6.35
+    },
+    "Cyclist": {
+     "points": -1.87,
+     "repeats": [
+      -2.08,
+      -1.66
+     ],
+     "interval": [
+      -5.73,
+      0.62
+     ],
+     "interval_drives": [
+      -7.11,
+      0.59
+     ],
+     "busy_drive": -6.98
+    }
+   },
+   "yaw_-2": {
+    "Car": {
+     "points": 0.15,
+     "repeats": [
+      0.35,
+      -0.04
+     ],
+     "interval": [
+      -0.73,
+      0.55
+     ],
+     "interval_drives": [
+      -0.71,
+      0.72
+     ],
+     "busy_drive": 2.84
+    },
+    "Pedestrian": {
+     "points": 2.41,
+     "repeats": [
+      3.57,
+      1.24
+     ],
+     "interval": [
+      0.74,
+      4.46
+     ],
+     "interval_drives": [
+      -0.59,
+      4.14
+     ],
+     "busy_drive": 2.63
+    },
+    "Cyclist": {
+     "points": -0.44,
+     "repeats": [
+      -1.45,
+      0.57
+     ],
+     "interval": [
+      -3.92,
+      2.18
+     ],
+     "interval_drives": [
+      -2.57,
+      1.46
+     ],
+     "busy_drive": -2.4
+    }
+   },
+   "yaw_+3": {
+    "Car": {
+     "points": -1.01,
+     "repeats": [
+      -1.85,
+      -0.16
+     ],
+     "interval": [
+      -1.9,
+      -0.14
+     ],
+     "interval_drives": [
+      -1.85,
+      -0.09
+     ],
+     "busy_drive": 2.7
+    },
+    "Pedestrian": {
+     "points": 1.17,
+     "repeats": [
+      1.68,
+      0.66
+     ],
+     "interval": [
+      -1.2,
+      3.09
+     ],
+     "interval_drives": [
+      -4.91,
+      2.99
+     ],
+     "busy_drive": 3.88
+    },
+    "Cyclist": {
+     "points": -3.06,
+     "repeats": [
+      -2.24,
+      -3.87
+     ],
+     "interval": [
+      -6.8,
+      -0.32
+     ],
+     "interval_drives": [
+      -8.28,
+      -0.58
+     ],
+     "busy_drive": -9.39
+    }
+   },
+   "yaw_-3": {
+    "Car": {
+     "points": 0.09,
+     "repeats": [
+      0.15,
+      0.03
+     ],
+     "interval": [
+      -1.16,
+      0.35
+     ],
+     "interval_drives": [
+      -1.3,
+      0.49
+     ],
+     "busy_drive": 0.43
+    },
+    "Pedestrian": {
+     "points": 0.98,
+     "repeats": [
+      1.44,
+      0.53
+     ],
+     "interval": [
+      -1.07,
+      3.2
+     ],
+     "interval_drives": [
+      -1.84,
+      3.6
+     ],
+     "busy_drive": 0.62
+    },
+    "Cyclist": {
+     "points": -0.84,
+     "repeats": [
+      -1.51,
+      -0.16
+     ],
+     "interval": [
+      -4.13,
+      1.9
+     ],
+     "interval_drives": [
+      -3.04,
+      1.35
+     ],
+     "busy_drive": -3.01
+    }
+   },
+   "yaw_+5": {
+    "Car": {
+     "points": -1.87,
+     "repeats": [
+      -2.08,
+      -1.67
+     ],
+     "interval": [
+      -2.31,
+      -0.48
+     ],
+     "interval_drives": [
+      -2.35,
+      -0.25
+     ],
+     "busy_drive": 4.2
+    },
+    "Pedestrian": {
+     "points": -2.52,
+     "repeats": [
+      -1.11,
+      -3.94
+     ],
+     "interval": [
+      -4.9,
+      -0.48
+     ],
+     "interval_drives": [
+      -7.08,
+      0.15
+     ],
+     "busy_drive": -1.74
+    },
+    "Cyclist": {
+     "points": -3.04,
+     "repeats": [
+      -2.99,
+      -3.09
+     ],
+     "interval": [
+      -6.18,
+      -0.79
+     ],
+     "interval_drives": [
+      -7.6,
+      -0.78
+     ],
+     "busy_drive": -7.84
+    }
+   },
+   "yaw_-5": {
+    "Car": {
+     "points": -0.57,
+     "repeats": [
+      -0.61,
+      -0.53
+     ],
+     "interval": [
+      -1.92,
+      -0.18
+     ],
+     "interval_drives": [
+      -1.86,
+      -0.2
+     ],
+     "busy_drive": -2.79
+    },
+    "Pedestrian": {
+     "points": -2.55,
+     "repeats": [
+      -0.54,
+      -4.56
+     ],
+     "interval": [
+      -5.6,
+      0.33
+     ],
+     "interval_drives": [
+      -5.55,
+      1.85
+     ],
+     "busy_drive": -3.9
+    },
+    "Cyclist": {
+     "points": -0.56,
+     "repeats": [
+      -0.66,
+      -0.46
+     ],
+     "interval": [
+      -4.03,
+      2.21
+     ],
+     "interval_drives": [
+      -5.23,
+      2.39
+     ],
+     "busy_drive": -5.89
+    }
+   },
+   "yaw_+7.5": {
+    "Car": {
+     "points": -1.82,
+     "repeats": [
+      -2.0,
+      -1.64
+     ],
+     "interval": [
+      -2.4,
+      -0.38
+     ],
+     "interval_drives": [
+      -2.59,
+      -0.05
+     ],
+     "busy_drive": -1.64
+    },
+    "Pedestrian": {
+     "points": -5.58,
+     "repeats": [
+      -4.59,
+      -6.58
+     ],
+     "interval": [
+      -7.99,
+      -3.03
+     ],
+     "interval_drives": [
+      -8.65,
+      -0.8
+     ],
+     "busy_drive": -6.58
+    },
+    "Cyclist": {
+     "points": -2.88,
+     "repeats": [
+      -2.36,
+      -3.41
+     ],
+     "interval": [
+      -6.42,
+      0.08
+     ],
+     "interval_drives": [
+      -6.07,
+      -0.2
+     ],
+     "busy_drive": -5.3
+    }
+   },
+   "yaw_-7.5": {
+    "Car": {
+     "points": -1.16,
+     "repeats": [
+      -1.99,
+      -0.34
+     ],
+     "interval": [
+      -1.92,
+      -0.22
+     ],
+     "interval_drives": [
+      -1.85,
+      -0.3
+     ],
+     "busy_drive": -2.95
+    },
+    "Pedestrian": {
+     "points": -4.33,
+     "repeats": [
+      -2.42,
+      -6.23
+     ],
+     "interval": [
+      -7.37,
+      -1.14
+     ],
+     "interval_drives": [
+      -7.44,
+      0.79
+     ],
+     "busy_drive": -5.64
+    },
+    "Cyclist": {
+     "points": -0.67,
+     "repeats": [
+      -0.98,
+      -0.35
+     ],
+     "interval": [
+      -4.77,
+      2.29
+     ],
+     "interval_drives": [
+      -5.04,
+      1.97
+     ],
+     "busy_drive": -4.45
+    }
+   },
+   "yaw_+10": {
+    "Car": {
+     "points": -1.95,
+     "repeats": [
+      -2.1,
+      -1.8
+     ],
+     "interval": [
+      -2.51,
+      -0.59
+     ],
+     "interval_drives": [
+      -2.69,
+      -0.26
+     ],
+     "busy_drive": -1.08
+    },
+    "Pedestrian": {
+     "points": -4.7,
+     "repeats": [
+      -3.83,
+      -5.57
+     ],
+     "interval": [
+      -7.33,
+      -1.63
+     ],
+     "interval_drives": [
+      -7.31,
+      -0.2
+     ],
+     "busy_drive": -5.16
+    },
+    "Cyclist": {
+     "points": -2.67,
+     "repeats": [
+      -2.58,
+      -2.76
+     ],
+     "interval": [
+      -6.14,
+      0.29
+     ],
+     "interval_drives": [
+      -5.89,
+      -0.1
+     ],
+     "busy_drive": -4.54
+    }
+   },
+   "yaw_-10": {
+    "Car": {
+     "points": -0.35,
+     "repeats": [
+      -0.75,
+      0.05
+     ],
+     "interval": [
+      -1.79,
+      0.09
+     ],
+     "interval_drives": [
+      -1.72,
+      0.03
+     ],
+     "busy_drive": -3.33
+    },
+    "Pedestrian": {
+     "points": -4.49,
+     "repeats": [
+      -2.33,
+      -6.65
+     ],
+     "interval": [
+      -7.45,
+      -1.88
+     ],
+     "interval_drives": [
+      -7.22,
+      -0.26
+     ],
+     "busy_drive": -6.03
+    },
+    "Cyclist": {
+     "points": -2.9,
+     "repeats": [
+      -1.95,
+      -3.86
+     ],
+     "interval": [
+      -5.85,
+      -0.4
+     ],
+     "interval_drives": [
+      -6.57,
+      -0.36
+     ],
+     "busy_drive": -4.43
+    }
+   },
+   "repaired_+0": {
+    "Car": {
+     "points": 0.51,
+     "repeats": [
+      0.6,
+      0.42
+     ],
+     "interval": [
+      0.29,
+      1.91
+     ],
+     "interval_drives": [
+      0.22,
+      1.91
+     ],
+     "busy_drive": 2.41
+    },
+    "Pedestrian": {
+     "points": 5.5,
+     "repeats": [
+      5.85,
+      5.15
+     ],
+     "interval": [
+      3.22,
+      7.68
+     ],
+     "interval_drives": [
+      0.76,
+      7.1
+     ],
+     "busy_drive": 7.69
+    },
+    "Cyclist": {
+     "points": 0.51,
+     "repeats": [
+      0.08,
+      0.95
+     ],
+     "interval": [
+      -1.41,
+      2.15
+     ],
+     "interval_drives": [
+      -1.72,
+      2.48
+     ],
+     "busy_drive": 1.19
+    }
+   },
+   "repaired_+3": {
+    "Car": {
+     "points": 0.52,
+     "repeats": [
+      0.61,
+      0.44
+     ],
+     "interval": [
+      0.31,
+      1.95
+     ],
+     "interval_drives": [
+      0.24,
+      1.98
+     ],
+     "busy_drive": 2.37
+    },
+    "Pedestrian": {
+     "points": 5.54,
+     "repeats": [
+      5.88,
+      5.19
+     ],
+     "interval": [
+      3.27,
+      7.73
+     ],
+     "interval_drives": [
+      0.82,
+      7.12
+     ],
+     "busy_drive": 7.7
+    },
+    "Cyclist": {
+     "points": 0.51,
+     "repeats": [
+      0.08,
+      0.95
+     ],
+     "interval": [
+      -1.41,
+      2.14
+     ],
+     "interval_drives": [
+      -1.73,
+      2.47
+     ],
+     "busy_drive": 1.19
+    }
+   },
+   "repaired_-3": {
+    "Car": {
+     "points": 0.51,
+     "repeats": [
+      0.59,
+      0.42
+     ],
+     "interval": [
+      0.28,
+      1.9
+     ],
+     "interval_drives": [
+      0.22,
+      1.93
+     ],
+     "busy_drive": 2.41
+    },
+    "Pedestrian": {
+     "points": 5.52,
+     "repeats": [
+      5.89,
+      5.15
+     ],
+     "interval": [
+      3.25,
+      7.7
+     ],
+     "interval_drives": [
+      0.88,
+      7.11
+     ],
+     "busy_drive": 7.7
+    },
+    "Cyclist": {
+     "points": 0.51,
+     "repeats": [
+      0.07,
+      0.95
+     ],
+     "interval": [
+      -1.41,
+      2.15
+     ],
+     "interval_drives": [
+      -1.73,
+      2.45
+     ],
+     "busy_drive": 1.19
+    }
+   },
+   "shift_+0.1": {
+    "Car": {
+     "points": 0.02,
+     "repeats": [
+      0.64,
+      -0.6
+     ],
+     "interval": [
+      -0.62,
+      1.23
+     ]
+    },
+    "Pedestrian": {
+     "points": 5.47,
+     "repeats": [
+      6.53,
+      4.41
+     ],
+     "interval": [
+      2.47,
+      8.16
+     ]
+    },
+    "Cyclist": {
+     "points": 0.8,
+     "repeats": [
+      0.93,
+      0.68
+     ],
+     "interval": [
+      -1.25,
+      3.75
+     ]
+    }
+   },
+   "shift_-0.1": {
+    "Car": {
+     "points": 0.93,
+     "repeats": [
+      2.32,
+      -0.46
+     ],
+     "interval": [
+      -0.13,
+      1.83
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.34,
+     "repeats": [
+      4.71,
+      3.98
+     ],
+     "interval": [
+      1.59,
+      7.16
+     ]
+    },
+    "Cyclist": {
+     "points": 0.71,
+     "repeats": [
+      0.28,
+      1.14
+     ],
+     "interval": [
+      -1.39,
+      3.07
+     ]
+    }
+   },
+   "shift_+0.2": {
+    "Car": {
+     "points": -0.14,
+     "repeats": [
+      0.49,
+      -0.77
+     ],
+     "interval": [
+      -1.07,
+      0.91
+     ]
+    },
+    "Pedestrian": {
+     "points": 5.03,
+     "repeats": [
+      6.8,
+      3.25
+     ],
+     "interval": [
+      1.12,
+      7.87
+     ]
+    },
+    "Cyclist": {
+     "points": 0.85,
+     "repeats": [
+      2.07,
+      -0.37
+     ],
+     "interval": [
+      -1.56,
+      2.99
+     ]
+    }
+   },
+   "shift_-0.2": {
+    "Car": {
+     "points": 0.81,
+     "repeats": [
+      2.15,
+      -0.52
+     ],
+     "interval": [
+      -0.27,
+      1.73
+     ]
+    },
+    "Pedestrian": {
+     "points": 3.39,
+     "repeats": [
+      4.02,
+      2.76
+     ],
+     "interval": [
+      0.64,
+      6.23
+     ]
+    },
+    "Cyclist": {
+     "points": -0.21,
+     "repeats": [
+      0.73,
+      -1.15
+     ],
+     "interval": [
+      -2.11,
+      2.2
+     ]
+    }
+   },
+   "shift_+0.5": {
+    "Car": {
+     "points": -0.39,
+     "repeats": [
+      0.18,
+      -0.96
+     ],
+     "interval": [
+      -1.64,
+      0.49
+     ]
+    },
+    "Pedestrian": {
+     "points": 1.38,
+     "repeats": [
+      1.83,
+      0.92
+     ],
+     "interval": [
+      -1.15,
+      3.47
+     ]
+    },
+    "Cyclist": {
+     "points": 0.54,
+     "repeats": [
+      1.37,
+      -0.28
+     ],
+     "interval": [
+      -2.23,
+      3.7
+     ]
+    }
+   },
+   "shift_-0.5": {
+    "Car": {
+     "points": -0.05,
+     "repeats": [
+      0.64,
+      -0.74
+     ],
+     "interval": [
+      -0.94,
+      1.04
+     ]
+    },
+    "Pedestrian": {
+     "points": 1.4,
+     "repeats": [
+      1.55,
+      1.25
+     ],
+     "interval": [
+      -1.17,
+      4.6
+     ]
+    },
+    "Cyclist": {
+     "points": -0.55,
+     "repeats": [
+      -1.73,
+      0.63
+     ],
+     "interval": [
+      -2.55,
+      1.63
+     ]
+    }
+   },
+   "late_100": {
+    "Car": {
+     "points": 0.18,
+     "repeats": [
+      0.76,
+      -0.4
+     ],
+     "interval": [
+      -0.3,
+      1.59
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.32,
+     "repeats": [
+      4.7,
+      3.93
+     ],
+     "interval": [
+      1.46,
+      6.61
+     ]
+    },
+    "Cyclist": {
+     "points": 2.28,
+     "repeats": [
+      3.74,
+      0.82
+     ],
+     "interval": [
+      -0.3,
+      5.95
+     ]
+    }
+   },
+   "late_300": {
+    "Car": {
+     "points": -0.43,
+     "repeats": [
+      -0.07,
+      -0.78
+     ],
+     "interval": [
+      -1.8,
+      0.19
+     ]
+    },
+    "Pedestrian": {
+     "points": 1.15,
+     "repeats": [
+      1.69,
+      0.6
+     ],
+     "interval": [
+      -2.48,
+      4.24
+     ]
+    },
+    "Cyclist": {
+     "points": -0.03,
+     "repeats": [
+      0.78,
+      -0.85
+     ],
+     "interval": [
+      -3.22,
+      3.47
+     ]
+    }
+   },
+   "frozen": {
+    "Car": {
+     "points": -0.64,
+     "repeats": [
+      -0.5,
+      -0.79
+     ],
+     "interval": [
+      -2.3,
+      -0.18
+     ]
+    },
+    "Pedestrian": {
+     "points": -1.42,
+     "repeats": [
+      1.3,
+      -4.14
+     ],
+     "interval": [
+      -4.24,
+      1.22
+     ]
+    },
+    "Cyclist": {
+     "points": -0.25,
+     "repeats": [
+      1.64,
+      -2.13
+     ],
+     "interval": [
+      -3.81,
+      3.37
+     ]
+    }
+   },
+   "black": {
+    "Car": {
+     "points": -2.51,
+     "repeats": [
+      -2.58,
+      -2.44
+     ],
+     "interval": [
+      -4.18,
+      -1.93
+     ]
+    },
+    "Pedestrian": {
+     "points": -9.53,
+     "repeats": [
+      -7.02,
+      -12.03
+     ],
+     "interval": [
+      -13.53,
+      -4.58
+     ]
+    },
+    "Cyclist": {
+     "points": 0.63,
+     "repeats": [
+      2.06,
+      -0.8
+     ],
+     "interval": [
+      -3.08,
+      4.07
+     ]
+    }
+   },
+   "noise": {
+    "Car": {
+     "points": -2.78,
+     "repeats": [
+      -2.88,
+      -2.68
+     ],
+     "interval": [
+      -4.57,
+      -2.12
+     ]
+    },
+    "Pedestrian": {
+     "points": -10.41,
+     "repeats": [
+      -8.36,
+      -12.46
+     ],
+     "interval": [
+      -14.36,
+      -5.14
+     ]
+    },
+    "Cyclist": {
+     "points": -0.45,
+     "repeats": [
+      1.24,
+      -2.13
+     ],
+     "interval": [
+      -3.73,
+      3.39
+     ]
+    }
+   },
+   "blurred": {
+    "Car": {
+     "points": -0.11,
+     "repeats": [
+      0.01,
+      -0.23
+     ],
+     "interval": [
+      -1.72,
+      0.44
+     ]
+    },
+    "Pedestrian": {
+     "points": 2.58,
+     "repeats": [
+      2.72,
+      2.43
+     ],
+     "interval": [
+      0.09,
+      5.04
+     ]
+    },
+    "Cyclist": {
+     "points": -0.13,
+     "repeats": [
+      0.97,
+      -1.23
+     ],
+     "interval": [
+      -3.34,
+      4.43
+     ]
+    }
+   },
+   "dark": {
+    "Car": {
+     "points": 0.14,
+     "repeats": [
+      0.76,
+      -0.48
+     ],
+     "interval": [
+      -0.74,
+      1.22
+     ]
+    },
+    "Pedestrian": {
+     "points": 3.95,
+     "repeats": [
+      6.14,
+      1.75
+     ],
+     "interval": [
+      0.63,
+      7.66
+     ]
+    },
+    "Cyclist": {
+     "points": 2.26,
+     "repeats": [
+      2.36,
+      2.17
+     ],
+     "interval": [
+      -0.32,
+      6.26
+     ]
+    }
+   },
+   "bright": {
+    "Car": {
+     "points": 0.23,
+     "repeats": [
+      0.94,
+      -0.48
+     ],
+     "interval": [
+      -0.63,
+      1.33
+     ]
+    },
+    "Pedestrian": {
+     "points": 3.36,
+     "repeats": [
+      4.98,
+      1.73
+     ],
+     "interval": [
+      0.14,
+      6.28
+     ]
+    },
+    "Cyclist": {
+     "points": 0.78,
+     "repeats": [
+      0.77,
+      0.79
+     ],
+     "interval": [
+      -1.28,
+      2.82
+     ]
+    }
+   },
+   "lasers_32": {
+    "Car": {
+     "points": 2.09,
+     "repeats": [
+      1.81,
+      2.37
+     ],
+     "interval": [
+      0.73,
+      2.55
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.97,
+     "repeats": [
+      3.97,
+      5.98
+     ],
+     "interval": [
+      1.8,
+      7.75
+     ]
+    },
+    "Cyclist": {
+     "points": 2.4,
+     "repeats": [
+      4.01,
+      0.8
+     ],
+     "interval": [
+      0.63,
+      3.83
+     ]
+    }
+   },
+   "lasers_16": {
+    "Car": {
+     "points": 3.15,
+     "repeats": [
+      3.0,
+      3.3
+     ],
+     "interval": [
+      1.89,
+      3.76
+     ]
+    },
+    "Pedestrian": {
+     "points": 6.38,
+     "repeats": [
+      5.29,
+      7.46
+     ],
+     "interval": [
+      4.64,
+      8.3
+     ]
+    },
+    "Cyclist": {
+     "points": 4.95,
+     "repeats": [
+      7.5,
+      2.4
+     ],
+     "interval": [
+      2.15,
+      9.49
+     ]
+    }
+   },
+   "lasers_8": {
+    "Car": {
+     "points": 3.96,
+     "repeats": [
+      4.07,
+      3.85
+     ],
+     "interval": [
+      2.91,
+      5.01
+     ]
+    },
+    "Pedestrian": {
+     "points": 3.92,
+     "repeats": [
+      4.33,
+      3.51
+     ],
+     "interval": [
+      2.46,
+      6.01
+     ]
+    },
+    "Cyclist": {
+     "points": 6.62,
+     "repeats": [
+      5.38,
+      7.85
+     ],
+     "interval": [
+      2.78,
+      11.92
+     ]
+    }
+   },
+   "clean_third": {
+    "Car": {
+     "points": 0.88,
+     "repeats": [
+      2.21,
+      -0.45
+     ],
+     "interval": [
+      -0.32,
+      1.43
+     ]
+    },
+    "Pedestrian": {
+     "points": 4.94,
+     "repeats": [
+      6.41,
+      3.46
+     ],
+     "interval": [
+      1.75,
+      7.85
+     ]
+    },
+    "Cyclist": {
+     "points": 0.78,
+     "repeats": [
+      0.7,
+      0.86
+     ],
+     "interval": [
+      -1.19,
+      2.94
+     ]
+    }
+   }
+  }
+ },
+ "break_even": {
+  "fusion": {
+   "yaw": {
+    "Car": {
+     "at": 0.67,
+     "interval": [
+      0.39,
+      1.08
+     ],
+     "repeats": [
+      0.71,
+      0.63
+     ],
+     "directions": [
+      0.56,
+      1.36
+     ],
+     "harm_from": 1.5,
+     "harm_from_mean": 1.5,
+     "harm_from_repeats": [
+      1.5,
+      1.5
+     ],
+     "harm_from_directions": [
+      1.5,
+      3.0
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      0.73,
+      0.6,
+      0.42,
+      -0.79,
+      -1.1,
+      -1.64,
+      -3.42,
+      -5.64,
+      -6.29,
+      -6.71
+     ],
+     "gain_interval": [
+      [
+       0.48,
+       2.26
+      ],
+      [
+       0.26,
+       1.81
+      ],
+      [
+       -0.24,
+       1.17
+      ],
+      [
+       -1.36,
+       0.15
+      ],
+      [
+       -2.25,
+       -0.66
+      ],
+      [
+       -2.93,
+       -1.13
+      ],
+      [
+       -4.15,
+       -2.56
+      ],
+      [
+       -6.48,
+       -4.57
+      ],
+      [
+       -7.59,
+       -5.5
+      ],
+      [
+       -7.81,
+       -5.63
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    },
+    "Pedestrian": {
+     "at": 1.13,
+     "interval": [
+      0.88,
+      1.44
+     ],
+     "repeats": [
+      1.17,
+      1.1
+     ],
+     "directions": [
+      1.09,
+      1.18
+     ],
+     "harm_from": 2.0,
+     "harm_from_mean": 1.5,
+     "harm_from_repeats": [
+      2.0,
+      1.5
+     ],
+     "harm_from_directions": [
+      1.5,
+      2.0
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      5.5,
+      5.05,
+      4.25,
+      0.98,
+      -2.71,
+      -6.28,
+      -11.8,
+      -20.73,
+      -23.41,
+      -23.03
+     ],
+     "gain_interval": [
+      [
+       3.64,
+       7.43
+      ],
+      [
+       3.3,
+       6.76
+      ],
+      [
+       2.73,
+       5.94
+      ],
+      [
+       -0.96,
+       2.68
+      ],
+      [
+       -5.01,
+       -0.39
+      ],
+      [
+       -9.12,
+       -3.17
+      ],
+      [
+       -15.76,
+       -7.76
+      ],
+      [
+       -26.26,
+       -15.6
+      ],
+      [
+       -29.85,
+       -17.75
+      ],
+      [
+       -29.45,
+       -17.15
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    },
+    "Cyclist": {
+     "at": 0.0,
+     "interval": [
+      0.0,
+      0.51
+     ],
+     "repeats": [
+      0.0,
+      0.0
+     ],
+     "directions": [
+      0.0,
+      0.0
+     ],
+     "harm_from": 1.0,
+     "harm_from_mean": 1.0,
+     "harm_from_repeats": [
+      1.0,
+      1.0
+     ],
+     "harm_from_directions": [
+      1.0,
+      1.0
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      -0.76,
+      -0.59,
+      -2.46,
+      -5.07,
+      -9.53,
+      -13.6,
+      -18.88,
+      -20.37,
+      -21.71,
+      -21.72
+     ],
+     "gain_interval": [
+      [
+       -3.81,
+       1.8
+      ],
+      [
+       -3.47,
+       1.8
+      ],
+      [
+       -5.67,
+       0.08
+      ],
+      [
+       -9.68,
+       -2.25
+      ],
+      [
+       -16.3,
+       -5.24
+      ],
+      [
+       -22.23,
+       -8.21
+      ],
+      [
+       -28.38,
+       -12.98
+      ],
+      [
+       -29.14,
+       -14.5
+      ],
+      [
+       -30.04,
+       -16.47
+      ],
+      [
+       -29.02,
+       -16.67
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    }
+   },
+   "shift": {
+    "Car": {
+     "at": 0.33,
+     "interval": [
+      0.0,
+      0.5
+     ],
+     "repeats": [
+      0.5,
+      0.07
+     ],
+     "directions": [
+      0.22,
+      0.5
+     ],
+     "harm_from": null,
+     "harm_from_mean": null,
+     "harm_from_repeats": [
+      null,
+      null
+     ],
+     "harm_from_directions": [
+      null,
+      null
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      0.39,
+      0.6,
+      0.51,
+      -0.65
+     ],
+     "gain_interval": [
+      [
+       -0.23,
+       1.91
+      ],
+      [
+       -0.28,
+       1.7
+      ],
+      [
+       -0.58,
+       1.4
+      ],
+      [
+       -1.5,
+       0.47
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    },
+    "Pedestrian": {
+     "at": 0.22,
+     "interval": [
+      0.14,
+      0.29
+     ],
+     "repeats": [
+      0.26,
+      0.18
+     ],
+     "directions": [
+      0.22,
+      0.22
+     ],
+     "harm_from": 0.5,
+     "harm_from_mean": 0.5,
+     "harm_from_repeats": [
+      0.5,
+      0.5
+     ],
+     "harm_from_directions": [
+      0.5,
+      null
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      4.86,
+      4.12,
+      0.83,
+      -10.45
+     ],
+     "gain_interval": [
+      [
+       2.34,
+       7.15
+      ],
+      [
+       1.3,
+       6.27
+      ],
+      [
+       -2.14,
+       3.22
+      ],
+      [
+       -14.63,
+       -6.78
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    },
+    "Cyclist": {
+     "at": 0.0,
+     "interval": [
+      0.0,
+      0.19
+     ],
+     "repeats": [
+      0.13,
+      0.0
+     ],
+     "directions": [
+      0.0,
+      0.0
+     ],
+     "harm_from": 0.5,
+     "harm_from_mean": 0.2,
+     "harm_from_repeats": [
+      0.5,
+      0.2
+     ],
+     "harm_from_directions": [
+      0.5,
+      0.5
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      -0.59,
+      -1.14,
+      -2.92,
+      -12.45
+     ],
+     "gain_interval": [
+      [
+       -2.86,
+       1.65
+      ],
+      [
+       -3.4,
+       1.35
+      ],
+      [
+       -5.98,
+       -0.14
+      ],
+      [
+       -22.13,
+       -6.51
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    }
+   }
+  },
+  "robust": {
+   "yaw": {
+    "Car": {
+     "at": 2.02,
+     "interval": [
+      0.45,
+      3.06
+     ],
+     "repeats": [
+      2.08,
+      1.19
+     ],
+     "directions": [
+      0.93,
+      3.19
+     ],
+     "harm_from": null,
+     "harm_from_mean": 5.0,
+     "harm_from_repeats": [
+      5.0,
+      null
+     ],
+     "harm_from_directions": [
+      10.0,
+      null
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      0.54,
+      0.44,
+      0.3,
+      0.14,
+      0.05,
+      0.01,
+      -0.48,
+      -1.29,
+      -1.5,
+      -1.17
+     ],
+     "gain_interval": [
+      [
+       0.34,
+       2.03
+      ],
+      [
+       0.27,
+       1.71
+      ],
+      [
+       -0.1,
+       1.11
+      ],
+      [
+       -0.63,
+       0.58
+      ],
+      [
+       -0.81,
+       0.42
+      ],
+      [
+       -0.98,
+       0.25
+      ],
+      [
+       -1.37,
+       0.02
+      ],
+      [
+       -2.01,
+       -0.41
+      ],
+      [
+       -2.0,
+       -0.4
+      ],
+      [
+       -1.96,
+       -0.38
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    },
+    "Pedestrian": {
+     "at": 3.59,
+     "interval": [
+      2.69,
+      4.72
+     ],
+     "repeats": [
+      4.28,
+      3.25
+     ],
+     "directions": [
+      3.62,
+      3.56
+     ],
+     "harm_from": 7.5,
+     "harm_from_mean": 5.0,
+     "harm_from_repeats": [
+      7.5,
+      5.0
+     ],
+     "harm_from_directions": [
+      7.5,
+      null
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      5.21,
+      5.22,
+      4.75,
+      4.1,
+      3.59,
+      2.86,
+      1.06,
+      -2.53,
+      -4.96,
+      -4.59
+     ],
+     "gain_interval": [
+      [
+       3.32,
+       7.69
+      ],
+      [
+       3.38,
+       7.11
+      ],
+      [
+       3.05,
+       6.63
+      ],
+      [
+       2.67,
+       5.63
+      ],
+      [
+       2.12,
+       5.12
+      ],
+      [
+       1.38,
+       4.37
+      ],
+      [
+       -0.68,
+       2.67
+      ],
+      [
+       -5.06,
+       -0.38
+      ],
+      [
+       -7.57,
+       -2.17
+      ],
+      [
+       -7.22,
+       -1.93
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    },
+    "Cyclist": {
+     "at": 0.61,
+     "interval": [
+      0.0,
+      8.57
+     ],
+     "repeats": [
+      0.56,
+      0.68
+     ],
+     "directions": [
+      0.9,
+      0.21
+     ],
+     "harm_from": null,
+     "harm_from_mean": 10.0,
+     "harm_from_repeats": [
+      null,
+      10.0
+     ],
+     "harm_from_directions": [
+      null,
+      null
+     ],
+     "largest_measured": 10.0,
+     "gain": [
+      0.44,
+      0.5,
+      0.16,
+      -0.56,
+      -1.01,
+      -1.18,
+      -1.92,
+      -1.79,
+      -1.79,
+      -2.79
+     ],
+     "gain_interval": [
+      [
+       -1.58,
+       2.24
+      ],
+      [
+       -1.4,
+       2.06
+      ],
+      [
+       -1.71,
+       1.7
+      ],
+      [
+       -2.89,
+       1.16
+      ],
+      [
+       -3.74,
+       1.0
+      ],
+      [
+       -4.72,
+       1.23
+      ],
+      [
+       -5.29,
+       0.61
+      ],
+      [
+       -4.92,
+       0.58
+      ],
+      [
+       -5.47,
+       1.02
+      ],
+      [
+       -5.82,
+       -0.32
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      5.0,
+      7.5,
+      10.0
+     ]
+    }
+   },
+   "shift": {
+    "Car": {
+     "at": 0.38,
+     "interval": [
+      0.0,
+      0.5
+     ],
+     "repeats": [
+      0.5,
+      0.0
+     ],
+     "directions": [
+      0.11,
+      0.48
+     ],
+     "harm_from": null,
+     "harm_from_mean": null,
+     "harm_from_repeats": [
+      null,
+      0.5
+     ],
+     "harm_from_directions": [
+      null,
+      null
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      0.86,
+      0.46,
+      0.31,
+      -0.21
+     ],
+     "gain_interval": [
+      [
+       -0.32,
+       1.43
+      ],
+      [
+       -0.31,
+       1.44
+      ],
+      [
+       -0.57,
+       1.21
+      ],
+      [
+       -1.14,
+       0.64
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    },
+    "Pedestrian": {
+     "at": 0.5,
+     "interval": [
+      0.46,
+      0.5
+     ],
+     "repeats": [
+      0.5,
+      0.5
+     ],
+     "directions": [
+      0.5,
+      0.5
+     ],
+     "harm_from": null,
+     "harm_from_mean": null,
+     "harm_from_repeats": [
+      null,
+      null
+     ],
+     "harm_from_directions": [
+      null,
+      null
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      4.97,
+      4.94,
+      4.25,
+      1.53
+     ],
+     "gain_interval": [
+      [
+       1.75,
+       7.85
+      ],
+      [
+       2.31,
+       7.4
+      ],
+      [
+       1.54,
+       6.45
+      ],
+      [
+       -0.31,
+       3.28
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    },
+    "Cyclist": {
+     "at": 0.5,
+     "interval": [
+      0.0,
+      0.5
+     ],
+     "repeats": [
+      0.46,
+      0.19
+     ],
+     "directions": [
+      0.5,
+      0.18
+     ],
+     "harm_from": null,
+     "harm_from_mean": null,
+     "harm_from_repeats": [
+      null,
+      null
+     ],
+     "harm_from_directions": [
+      null,
+      null
+     ],
+     "largest_measured": 0.5,
+     "gain": [
+      0.85,
+      0.94,
+      0.38,
+      0.08
+     ],
+     "gain_interval": [
+      [
+       -1.19,
+       2.94
+      ],
+      [
+       -1.19,
+       3.32
+      ],
+      [
+       -1.36,
+       2.36
+      ],
+      [
+       -2.2,
+       2.51
+      ]
+     ],
+     "errors": [
+      0.0,
+      0.1,
+      0.2,
+      0.5
+     ]
+    }
+   }
+  }
+ }
+}

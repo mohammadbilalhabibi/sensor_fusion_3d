@@ -1,0 +1,88 @@
+{
+ "written": "2026-12-25 19:47",
+ "changed": "2026-12-25 20:21",
+ "reason_for_the_change": "The first version fixed the frames at 07:00 on 26 December. The trainings need much longer than the download, so at that time no detector could have been tested. Still no detector had seen a test frame.",
+ "why": "The download is slow. This rule says which frames are used if some are missing. It depends only on the order and the progress of the download, never on a result. No detector had seen a test frame when it was written.",
+ "second_change": {
+  "changed": "2026-12-26 16:42",
+  "what": "The camera is also turned by 7.5 and 10 degrees to both sides. Before, the largest angle was 5 degrees. The frames and all other rules stay the same.",
+  "why": "The prediction from fitting frames (prediction.json) says 6.5 degrees for cars. With angles up to 5 degrees the test could not have shown whether that is right. Still no detector had seen a test frame."
+ },
+ "converted_when_written": {
+  "fit": 1194,
+  "dev": 198,
+  "test": 0
+ },
+ "download_order": [
+  "1,800 fitting frames and 300 development frames (mixed)",
+  "test third A",
+  "test third B",
+  "test third C",
+  "the other fitting and development frames"
+ ],
+ "test_thirds": {
+  "how": "official validation split, sorted by recording and picture number; A = positions 0, 3, 6, ..., B = 1, 4, 7, ..., C = 2, 5, 8, ...",
+  "A": {
+   "frames": 1257,
+   "sha256_of_sorted_numbers": "12314b6766d9308c28f18c6cc06a1362417f037df47466ef8a58b368b9e3ff52"
+  },
+  "B": {
+   "frames": 1256,
+   "sha256_of_sorted_numbers": "33fed9fab480230bc44962a24202e4bef135d120421a24e0f8df061c9a7fee95"
+  },
+  "C": {
+   "frames": 1256,
+   "sha256_of_sorted_numbers": "28ab4c3d4843951a386ee9d508555ae5df65e94ff80f1ab904f10a04126cfe79"
+  }
+ },
+ "time_of_the_decision": "When the three detectors of repeat 1 are completely trained, before the first test. scripts/decide_test.py writes it into this file; it counts files and looks at no result.",
+ "rule_for_the_test": [
+  "All thirds that are complete at that moment are used. If something is missing that needs at most three more hours at the speed of the hour before, the decision waits for it once.",
+  "Frames of an incomplete third are not used. If not even A is complete, the test waits until A is complete.",
+  "The camera angles, the healthy camera, the camera that is off and the correction of the angle use all chosen thirds. The other failures always use A. If the time runs out, failures are left out, never frames.",
+  "The late camera needs 2,514 earlier pictures from another archive, which are loaded after the thirds. If they are missing, the two conditions with late pictures are left out.",
+  "The standing picture and the correction of the angle look at earlier pictures of the same drive. They are only tested if A, B and C are complete.",
+  "All detectors and both repeats use the same frames. After the first test run no frame, setting or line of code that changes a result is changed.",
+  "If something is missing, README.md says at the results how many frames were used, that this is not the complete validation split, that the values cannot be compared directly with published ones, and which failures were left out."
+ ],
+ "rule_for_the_training": [
+  "There are exactly two repeats. Repeat 2 is trained, tested and reported whatever repeat 1 shows. There is no third one.",
+  "The first network of a repeat uses the fitting frames that are there when a part of its training starts, so their number grows, and repeat 2 can see more frames than repeat 1.",
+  "The three detectors of a repeat all use the last list of frames of their first network.",
+  "README.md names the number of frames that each repeat used.",
+  "Settings are chosen on the development frames that are there when the first network of repeat 1 is finished (300 are planned)."
+ ],
+ "first_version": {
+  "decision_time": "2026-12-26 07:00",
+  "rule_for_the_test": [
+   "All three thirds complete at the decision time: the test is the complete official validation split (3,769 frames).",
+   "Otherwise, if the missing test frames need at most three more hours at the speed of the hour before, the decision waits for them, until 10:00 at the latest.",
+   "Otherwise the test consists of the thirds that are complete, in the order A, B, C. Frames of an incomplete third are not used.",
+   "If not even A is complete, the test waits until A is complete and uses only A.",
+   "The failures that are planned for one third always use A.",
+   "All detectors, all failures and both repeats use the same frames. After the first test run no frame is added.",
+   "If a third is missing, README.md says at the results how many frames were used, that this is not the complete validation split, and that the values cannot be compared directly with published ones."
+  ],
+  "rule_for_the_training": [
+   "The first network of a repeat uses the fitting frames that are there when a part of its training starts (about every hour), so their number grows.",
+   "The three detectors of a repeat all use the last list of frames of their first network.",
+   "The fitting frames at the end of the download order are only loaded after all test frames. README.md names the number of frames that each repeat used.",
+   "Settings are chosen on the development frames that are there at that time (300 are planned)."
+  ]
+ },
+ "decision": {
+  "time": "2026-12-26 19:38",
+  "thirds": [
+   "A",
+   "B",
+   "C"
+  ],
+  "frames_there": {
+   "A": 1257,
+   "B": 1256,
+   "C": 1256
+  },
+  "late_pictures": true,
+  "left_out": []
+ }
+}

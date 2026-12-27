@@ -1,0 +1,48 @@
+{
+ "time": "2026-12-26 19:38",
+ "note": "written before the first test; line ends of text files do not count",
+ "results": {
+  "test_plan": "692ed64b0bcdf449e9750be584ddc145cbef45cdae48dd970405a1a88bca06b9",
+  "prediction": "e5f25948c51d5ad84cd157e87c7d6eaac88420ed8e07a5ed04faf559885a2981",
+  "settings": "63b67fdfe7e15eba335cb84cfe84a1ed614641e4452d35fd3fc262491a678df6",
+  "split": "7f495ade267c24468da9525d47a3d61386f9c955b3db44fc6287bbf711e47ab3",
+  "image_network": "61f2e3ef463fd6ad8211833e6018041f018a194d74f4223f777170f1de24896b"
+ },
+ "weights": {
+  "fusion_1": "42317dc12947bbaacf76466516a15f52e14478ebb38e12517f16ba0d6db5f8ff",
+  "image_network": "6058101c7cf78e31458b68b0c759ab5e3a7b9d6d77b10aa3c8d610c575015b7c",
+  "lidar_1": "be8ddf7911a1910530c67ee3822988826a55290c8af3bd7825f8401036f18db8",
+  "robust_1": "b292270804e435e5660cf4f065eb19ccd41c0e6393b694401f14266c9ee57f7a"
+ },
+ "code": {
+  "__init__.py": "7a6a37c8ff2959476090d5dbd07e8afad8c3e2182370595048fcff2dfc023172",
+  "baseline.py": "2b303d9b6acb0e06c814eacd8a91f37f60c28a2f4328958ac50662bc8070b85b",
+  "camera.py": "a8b5e181bb761b4c716e10497237dd8d9c4b442b11c4ab005fd2cf8b859eaa9b",
+  "config.py": "e6e883f3849f4dc98a37e226d7d3b797bb7bfacccb0bf5b9d76e535fdca8e211",
+  "convert.py": "9a3d30d0b17518c60b6babfed2c4c17462ce36ec03586f73936db780e89a4a89",
+  "dataset.py": "bd29f7e1fd08581610638116bdb55ce9a800badbbd351da949dfa8c02da9a195",
+  "detections.py": "0d11f4588f0e1283b89194b35d9b676d4e04ef790ba0bb64b774d29bd74003bb",
+  "download.py": "e271b5e83d7865a06d486bdac2073028c1aa09f033aa6ccdc31daa2e880b54a1",
+  "draw.py": "203b4dbf8d3732e86949b8820a5a2455cf8f44a12431820d221eb0d7e0f1ea5a",
+  "export.py": "e2abf4dc74a4cc75d6d7e076d90d5df33fb29696201d832355597885ca9107c7",
+  "faults.py": "21c84976f2957561078de8fce673be0afbdc05d559cbc4a6f56c221a43ea3e16",
+  "fit_readout.py": "76c2d08e456a751f21d4fa1c796f989e29f29496a2a0a99df29bc0522121d328",
+  "front.py": "98e92199fbd1622b2842d2b88872d2ee8c69239672dd0c7f6b717429d39bf092",
+  "geometry.py": "426d4f2db13d4227a1abc1bc2eb32eac3ad5cebe8d14d9ae554d361077eaebb7",
+  "kitti.py": "1b8b4437876a76cccb55ea94ba4862d46d453963c7f5cda458e74ed3537958f8",
+  "kitti_eval.py": "6f1a2263f1b676162b3fdbda3d6454c56c06d637ace03f7f5d2d8c6be5a28fb1",
+  "losses.py": "ca6584b3c8faefe30488cf3e690b4e83a492fcd4f12f9dc8a7bc34fb14e59fc9",
+  "measure.py": "0c14a47508f86a34d6be03c8c9a0352ab7f3f9835c9ebaeebfdd04986350bc62",
+  "model.py": "d0b649878063a960aaf74dcef13b080f60409f40f069627debae02c683237d0a",
+  "predict.py": "b68a5ed5bb9247e7e91f3e5f423fab4a775a4525f2b4370f613718d92c82bead",
+  "publish.py": "1d5f269435b1554261da69ba27a37634847ddfd12598000b873c8e82c4d1d0e0",
+  "runtime.py": "d9edb1eb06b25cf3be874d78067da8f70e22ee29594dfafc4b6c55cff9de171d",
+  "show.py": "6cd2554986504179f46de13cc0ecad00cdb98e27f2fe5f9190ce10bca36695fd",
+  "store_scores.py": "772befa5d98debc8e8b8fcadfcfabdb43ce1a9e0562d533f8ae6a12a484dd202",
+  "study.py": "b30d9e2c5a2ea0b3996c9941bb8449721a39c62b1cf2e12399858023b8a41bdc",
+  "targets.py": "1d73da268cbc675460cf02a64939b294ceacc99f9ff82aa91e3e6251fc636cdd",
+  "train.py": "b5b4871b8919d79725262fdc096e5c92df9238052ddf96b061e4814961dac439",
+  "uncertainty.py": "29df893c1c82c37f624afbfdadb3172dfcf00b6572e25d4d7ba24f3f1ce7e572",
+  "watch.py": "e44965270a0dc1a61e4c66e4b1c3253076c6a360cd8994fa466ea3ba10a442e0"
+ }
+}
