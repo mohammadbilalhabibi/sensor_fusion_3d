@@ -1,0 +1,10 @@
+# Everything that is needed to train, measure and test again
+-r requirements.txt
+scikit-learn==1.9.1
+shapely==2.2.0
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.32.0
+psutil==7.2.2
+pytest==9.2.0
+ruff==0.17.5

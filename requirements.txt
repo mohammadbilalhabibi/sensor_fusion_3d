@@ -1,0 +1,8 @@
+# Detector and demo; the tests and the training also need requirements-dev.txt
+numpy==2.4.6
+scipy==1.18.1
+torch==2.15.0
+torchvision==0.29.2
+opencv-python-headless==4.11.0.86
+pillow==12.2.0
+matplotlib==3.11.0

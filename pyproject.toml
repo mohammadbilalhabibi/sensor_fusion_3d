@@ -1,0 +1,22 @@
+[project]
+name = "sensor-fusion-3d"
+version = "1.0.0"
+description = "3D object detection with camera and LiDAR on KITTI, and the sensor error at which the camera does more harm than good"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+packages = ["fusion3d"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fusion3d.targets.Decoding"]    # a frozen dataclass may be a default value

@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+/data/
+/data_folder.txt
+/output/
+/examples/scores/
+/examples/onnx/
+build/
+kernel.errors.txt
+# 13 MB, put together by scripts/image_network.py
+/weights/image_network.pt
+# repeat 2: only its results are published, the weights would double the size
+/weights/*_2.pt
