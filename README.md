@@ -316,7 +316,8 @@ not depend on it.
 
 ## Run it
 
-You need Python 3.12 or newer. I tested this on Windows 11 with Python 3.12, not yet on Linux. The detectors of repeat
+You need Python 3.12 or newer. I tested this on Windows 11 with Python 3.12. The tests, the C++ program and the demo
+also run on Ubuntu 24.04 in the automatic checks of this repository; the training never ran there. The detectors of repeat
 1 and six sample frames are in this repository. The image network would make it too large: the first start of the demo
 loads the original from torchvision (13 MB) and puts my own last layers into it (`scripts/image_network.py`). The
 result is the same file, byte for byte, as in my tests.
