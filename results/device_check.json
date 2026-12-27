@@ -1,0 +1,22 @@
+{
+ "written": "2026-12-26 16:59",
+ "what": "The same 3 training batches and then 20 training steps from the checkpoint of base_1 at step 7,312, on the processor and on the graphics card. The limits were written down before.",
+ "processor": "Intel Core i7-1165G7, PyTorch 2.15.0, NumPy 2.4.6",
+ "graphics_card": "NVIDIA GeForce MX350 (2 GB), PyTorch 2.7.0 with CUDA 11.8, NumPy 1.26.4; the loss is computed on the processor",
+ "largest_difference_of_the_inputs": {
+  "measured": 2.4e-07,
+  "limit": 1e-05
+ },
+ "loss_parts_relative": {
+  "measured": 2e-05,
+  "limit": 0.001
+ },
+ "gradient_relative": {
+  "measured": 0.0022,
+  "limit": 0.01
+ },
+ "mean_loss_of_20_steps_relative": {
+  "measured": 5.2e-05,
+  "limit": 0.01
+ }
+}

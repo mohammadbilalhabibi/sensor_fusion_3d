@@ -1,0 +1,298 @@
+{
+ "rules": {
+  "frames": 472,
+  "time": "2026-12-26 17:28",
+  "best": {
+   "cell": 0.3,
+   "above": 0.2,
+   "fewest": 15
+  },
+  "tried": [
+   {
+    "settings": {
+     "cell": 0.2,
+     "above": 0.2,
+     "fewest": 8
+    },
+    "ap": {
+     "Car": 20.71,
+     "Pedestrian": 5.78,
+     "Cyclist": 25.39,
+     "mean": 17.3
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.2,
+     "above": 0.2,
+     "fewest": 15
+    },
+    "ap": {
+     "Car": 20.71,
+     "Pedestrian": 5.78,
+     "Cyclist": 25.39,
+     "mean": 17.3
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.2,
+     "above": 0.3,
+     "fewest": 8
+    },
+    "ap": {
+     "Car": 20.76,
+     "Pedestrian": 5.49,
+     "Cyclist": 23.45,
+     "mean": 16.57
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.2,
+     "above": 0.3,
+     "fewest": 15
+    },
+    "ap": {
+     "Car": 20.76,
+     "Pedestrian": 5.49,
+     "Cyclist": 23.46,
+     "mean": 16.57
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.3,
+     "above": 0.2,
+     "fewest": 8
+    },
+    "ap": {
+     "Car": 22.2,
+     "Pedestrian": 5.45,
+     "Cyclist": 24.6,
+     "mean": 17.42
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.3,
+     "above": 0.2,
+     "fewest": 15
+    },
+    "ap": {
+     "Car": 22.2,
+     "Pedestrian": 5.45,
+     "Cyclist": 24.64,
+     "mean": 17.43
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.3,
+     "above": 0.3,
+     "fewest": 8
+    },
+    "ap": {
+     "Car": 22.5,
+     "Pedestrian": 5.1,
+     "Cyclist": 20.78,
+     "mean": 16.13
+    }
+   },
+   {
+    "settings": {
+     "cell": 0.3,
+     "above": 0.3,
+     "fewest": 15
+    },
+    "ap": {
+     "Car": 22.5,
+     "Pedestrian": 5.1,
+     "Cyclist": 20.82,
+     "mean": 16.14
+    }
+   }
+  ]
+ },
+ "decoding": {
+  "frames": 472,
+  "time": "2026-12-26 17:47",
+  "best": {
+   "lowest": 0.15,
+   "most": 60,
+   "fit_power": 0.5,
+   "overlap": 0.1
+  },
+  "tried": [
+   {
+    "settings": {
+     "lowest": 0.04,
+     "most": 60,
+     "fit_power": 0.0,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.24,
+     "Pedestrian": 51.52,
+     "Cyclist": 66.4,
+     "mean": 60.39
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.04,
+     "most": 60,
+     "fit_power": 0.25,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.74,
+     "Pedestrian": 52.21,
+     "Cyclist": 66.42,
+     "mean": 60.79
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.04,
+     "most": 60,
+     "fit_power": 0.5,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.4,
+     "Pedestrian": 52.91,
+     "Cyclist": 65.76,
+     "mean": 61.02
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.04,
+     "most": 60,
+     "fit_power": 0.75,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.91,
+     "Pedestrian": 53.14,
+     "Cyclist": 63.43,
+     "mean": 60.49
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.08,
+     "most": 60,
+     "fit_power": 0.0,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.24,
+     "Pedestrian": 51.52,
+     "Cyclist": 66.4,
+     "mean": 60.39
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.08,
+     "most": 60,
+     "fit_power": 0.25,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.74,
+     "Pedestrian": 52.21,
+     "Cyclist": 66.42,
+     "mean": 60.79
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.08,
+     "most": 60,
+     "fit_power": 0.5,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.4,
+     "Pedestrian": 52.91,
+     "Cyclist": 65.76,
+     "mean": 61.03
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.08,
+     "most": 60,
+     "fit_power": 0.75,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.91,
+     "Pedestrian": 53.15,
+     "Cyclist": 63.48,
+     "mean": 60.52
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.15,
+     "most": 60,
+     "fit_power": 0.0,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.24,
+     "Pedestrian": 51.52,
+     "Cyclist": 67.03,
+     "mean": 60.6
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.15,
+     "most": 60,
+     "fit_power": 0.25,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 63.74,
+     "Pedestrian": 52.21,
+     "Cyclist": 67.1,
+     "mean": 61.01
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.15,
+     "most": 60,
+     "fit_power": 0.5,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.4,
+     "Pedestrian": 52.92,
+     "Cyclist": 66.49,
+     "mean": 61.27
+    }
+   },
+   {
+    "settings": {
+     "lowest": 0.15,
+     "most": 60,
+     "fit_power": 0.75,
+     "overlap": 0.1
+    },
+    "ap": {
+     "Car": 64.91,
+     "Pedestrian": 53.26,
+     "Cyclist": 64.05,
+     "mean": 60.74
+    }
+   }
+  ],
+  "network": "base_1"
+ }
+}
